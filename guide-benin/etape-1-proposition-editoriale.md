@@ -6,6 +6,18 @@
 
 ---
 
+## Mise à jour du 01/12/2026 : vos décisions
+
+| Question | Votre choix |
+|---|---|
+| Le Nord | **Garder Natitingou et Nikki**, avec un encadré sécurité. Pas d'incitation à visiter la Pendjari et le W |
+| Kétou | **Ajouté** : chapitre court d'une page |
+| Photos | **Uniquement des photos libres de droits** (licences libres de type Creative Commons ou domaine public, avec le crédit de l'auteur) |
+| Format | **Horizontal**, pensé pour l'écran (magazine numérique) |
+| Pages « Bénin Bouge » et « Gro Griot » | En attente de leurs liens |
+
+**Vidéos vérifiées** : l'accès à YouTube est désormais ouvert. Sur les 47 vidéos présélectionnées, 45 existent et le nom de leur chaîne est confirmé (✅ dans les tableaux). Deux liens morts ont été retirés. Les dates de publication seront relevées à l'étape 2.
+
 ## 0. Avant de lire : méthode, limites et légende
 
 ### Légende de fiabilité (utilisée dans tout le document)
@@ -78,9 +90,10 @@ Ces constats orientent la ligne éditoriale du guide.
 | 7 | **Possotomè** (commune de Bopa) | Mono | Lac Ahémé, source thermale, écotourisme, belvédère de Bopa | 2 |
 | 8 | **Dassa-Zoumè** | Collines | Les 41 collines, grotte mariale d'Arigbo (plus grand pèlerinage du pays), Centre Okuta | 2 |
 | 9 | **Savalou** | Collines | Fête de l'igname (15 août), royaume Gbaguidi | 1 |
-| 10 | **Natitingou** (pays Somba) | Atacora | Tata Somba, Koussoukoingou, Boukoumbé, chutes de Kota : les plus beaux paysages du pays. **Sous réserve de la décision n° 1** | 4 |
-| 11 | **Nikki** | Borgou | La Gaani, la plus spectaculaire fête équestre du pays. **Sous réserve de la décision n° 1** | 1 |
-| | | | **Total chapitres-villes** | **36** |
+| 10 | **Natitingou** (pays Somba) | Atacora | Tata Somba, Koussoukoingou, Boukoumbé, chutes de Kota : les plus beaux paysages du pays. Encadré sécurité | 4 |
+| 11 | **Nikki** | Borgou | La Gaani, la plus spectaculaire fête équestre du pays. Encadré sécurité | 1 |
+| 12 | **Kétou** | Plateau | Ancienne cité royale yoruba, porte d'Akaba Idena, palais royal, grand marché | 1 |
+| | | | **Total chapitres-villes** | **37** |
 
 ### 2.2 Villes examinées et non retenues comme chapitres (avec la raison)
 
@@ -91,7 +104,7 @@ Ces constats orientent la ligne éditoriale du guide.
 | **Djougou** | Villages Taneka (Taneka Koko à ≈20 km), marchés | Intérêt concentré sur un seul site, hors de la ville | Escapade dans le chapitre Natitingou (« sur la route ») |
 | **Boukoumbé, Koussoukoingou** | Tata Somba en milieu originel, belvédère à 570 m | Villages proches de Natitingou | Intégrés au chapitre Natitingou |
 | **Bohicon** | Agongointo-Zoungoudo, gare routière | À 10 km d'Abomey | Intégré au chapitre Abomey |
-| **Kétou** | Porte d'Akaba Idena, palais royal, cité yoruba | Sources insuffisantes, aucune vidéo de qualité trouvée | **En réserve** : peut devenir un chapitre court si vous le souhaitez |
+| **Kétou** | Porte d'Akaba Idena, palais royal, cité yoruba | — | **Devenu le chapitre 12** (décision du 01/12/2026) |
 | **Bonou** | Forêts sacrées, singes à ventre roux, source thermale, jardin botanique | Peu d'offre d'accueil documentée | Mention dans le circuit de l'Ouémé (depuis Porto-Novo) |
 | **Pobè** | Palais royal, forêt | Intérêt limité pour un visiteur | Non traité |
 | **Parakou** | Grande ville du Nord, carrefour | Peu d'attractions propres | Base logistique mentionnée dans Nikki |
@@ -177,14 +190,13 @@ Fourchettes de prix : les tarifs « à partir de » relevés sur les plateformes
 
 | Titre | Chaîne | Lien | Ce qu'on y voit |
 |---|---|---|---|
-| Cotonou City - Benin 4K By Drone 2025 | à confirmer | [youtube.com/watch?v=4kf0AojDZh8](https://www.youtube.com/watch?v=4kf0AojDZh8) | Vues aériennes de la ville (version 2025) |
-| Étoile Rouge Hyperlapse Cotonou | Benin Drone Lab | [youtube.com/watch?v=98wZk-LNj1M](https://www.youtube.com/watch?v=98wZk-LNj1M) | Hyperlapse aérien de l'Étoile Rouge |
-| Cotonou : Voici l'imposante Statue de l'Amazone | à confirmer | [youtube.com/watch?v=KT7rDPsfXqQ](https://www.youtube.com/watch?v=KT7rDPsfXqQ) | La statue et l'esplanade |
-| Place amazone de Cotonou | à confirmer | [youtube.com/watch?v=tJTl_uVtJUU](https://www.youtube.com/watch?v=tJTl_uVtJUU) | L'esplanade la nuit |
-| I VISITED THE AMAZON STATUE IN COTONOU… | à confirmer | [youtube.com/watch?v=J8bzgNN7_l4](https://www.youtube.com/watch?v=J8bzgNN7_l4) | Vlog anglophone, regard de visiteur |
-| We Love Eya 2025 | à confirmer | [youtube.com/watch?v=h-_1rXoSZ4g](https://www.youtube.com/watch?v=h-_1rXoSZ4g) | Ambiance du festival 2025 |
-| Wizkid au We Love Eya 2025 : Cotonou en Délire | à confirmer | [youtube.com/watch?v=qC6S_0AbVhY](https://www.youtube.com/watch?v=qC6S_0AbVhY) | Concert de Wizkid |
-| Davido & Ayra Starr SHUT DOWN WeLovEya Festival in Cotonou! | à confirmer | [youtube.com/watch?v=enCZp5mMX8k](https://www.youtube.com/watch?v=enCZp5mMX8k) | Concert, foule |
+| Cotonou City - Benin 4K By Drone 2025 | The World ✅ | [youtube.com/watch?v=4kf0AojDZh8](https://www.youtube.com/watch?v=4kf0AojDZh8) | Vues aériennes de la ville (version 2025) |
+| Étoile Rouge Hyperlapse Cotonou | BÉNIN DRONE LAB ✅ | [youtube.com/watch?v=98wZk-LNj1M](https://www.youtube.com/watch?v=98wZk-LNj1M) | Hyperlapse aérien de l'Étoile Rouge |
+| Cotonou : Voici l'imposante Statue de l'Amazone | The Ways of Africa ✅ | [youtube.com/watch?v=KT7rDPsfXqQ](https://www.youtube.com/watch?v=KT7rDPsfXqQ) | La statue et l'esplanade |
+| Place amazone de Cotonou | Bénin Miton ✅ | [youtube.com/watch?v=tJTl_uVtJUU](https://www.youtube.com/watch?v=tJTl_uVtJUU) | L'esplanade la nuit |
+| I VISITED THE AMAZON STATUE IN COTONOU… | Mr Kpakam ✅ | [youtube.com/watch?v=J8bzgNN7_l4](https://www.youtube.com/watch?v=J8bzgNN7_l4) | Vlog anglophone, regard de visiteur |
+| We Love Eya 2025 | ADIO OMAR ✅ | [youtube.com/watch?v=h-_1rXoSZ4g](https://www.youtube.com/watch?v=h-_1rXoSZ4g) | Ambiance du festival 2025 |
+| Wizkid au We Love Eya 2025 : Cotonou en Délire | ADIO OMAR ✅ | [youtube.com/watch?v=qC6S_0AbVhY](https://www.youtube.com/watch?v=qC6S_0AbVhY) | Concert de Wizkid |
 
 ---
 
@@ -232,13 +244,13 @@ Offre **insuffisamment documentée** à ce stade : *Hakuna Matata* (grillades, p
 
 | Titre | Chaîne | Lien | Ce qu'on y voit |
 |---|---|---|---|
-| Journée en mémoire de l'esclavage : au Bénin, sur les traces des esclaves à Ouidah | à confirmer (format reportage TV) | [youtube.com/watch?v=XWhK2HQaugk](https://www.youtube.com/watch?v=XWhK2HQaugk) | La Route de l'Esclave racontée |
-| La Porte de Non Retour à Ouidah, Bénin : Un Voyage Historique… Ep. 4 | à confirmer | [youtube.com/watch?v=g6tbpzO2zXY](https://www.youtube.com/watch?v=g6tbpzO2zXY) | Le parcours jusqu'à la Porte |
-| VLOG OUIDAH : Porte de Non Retour / Mémorial du Grand Jubilé de l'an 2000 | à confirmer | [youtube.com/watch?v=HpEbHqecFFY](https://www.youtube.com/watch?v=HpEbHqecFFY) | Vlog francophone |
-| Vodun Days 2026 à Ouidah : le Bénin célèbre ses racines et son art | à confirmer | [youtube.com/watch?v=aaapmbWY45s](https://www.youtube.com/watch?v=aaapmbWY45s) | Synthèse de l'édition 2026 |
-| Thousands Celebrate Vodun Days in Ouidah Benin | à confirmer (MetroTV selon les résultats) | [youtube.com/watch?v=5LtKnkKZKfU](https://www.youtube.com/watch?v=5LtKnkKZKfU) | Foule, processions |
-| Celebrating Benin's Vodun heritage | FRANCE 24 English | [youtube.com/watch?v=tB_KrqBk7_g](https://www.youtube.com/watch?v=tB_KrqBk7_g) | Reportage international |
-| VODOUN DAYS 2026 – EXCLUSIVE ACCESS | à confirmer | [youtube.com/watch?v=L4z9_QjdTjM](https://www.youtube.com/watch?v=L4z9_QjdTjM) | Coulisses (à visionner) |
+| Journée en mémoire de l'esclavage : au Bénin, sur les traces des esclaves à Ouidah | FRANCE 24 ✅ | [youtube.com/watch?v=XWhK2HQaugk](https://www.youtube.com/watch?v=XWhK2HQaugk) | La Route de l'Esclave racontée |
+| La Porte de Non Retour à Ouidah, Bénin : Un Voyage Historique… Ep. 4 | JaseNomade ✅ | [youtube.com/watch?v=g6tbpzO2zXY](https://www.youtube.com/watch?v=g6tbpzO2zXY) | Le parcours jusqu'à la Porte |
+| VLOG OUIDAH : Porte de Non Retour / Mémorial du Grand Jubilé de l'an 2000 | Choupin Lore ✅ | [youtube.com/watch?v=HpEbHqecFFY](https://www.youtube.com/watch?v=HpEbHqecFFY) | Vlog francophone |
+| Vodun Days 2026 à Ouidah : le Bénin célèbre ses racines et son art | DW Afrique ✅ | [youtube.com/watch?v=aaapmbWY45s](https://www.youtube.com/watch?v=aaapmbWY45s) | Synthèse de l'édition 2026 |
+| Thousands Celebrate Vodun Days in Ouidah Benin | METRO TV ✅ | [youtube.com/watch?v=5LtKnkKZKfU](https://www.youtube.com/watch?v=5LtKnkKZKfU) | Foule, processions |
+| Celebrating Benin's Vodun heritage | FRANCE 24 English ✅ | [youtube.com/watch?v=tB_KrqBk7_g](https://www.youtube.com/watch?v=tB_KrqBk7_g) | Reportage international |
+| FIRST TIME AT THE VODUN DAYS – DAY 1 – OUIDAH CITY | Mk Cedric ✅ | [youtube.com/watch?v=L4z9_QjdTjM](https://www.youtube.com/watch?v=L4z9_QjdTjM) | Vlog de visiteur, 1er jour |
 
 ---
 
@@ -279,11 +291,11 @@ Offre **insuffisamment documentée** à ce stade : *Hakuna Matata* (grillades, p
 
 | Titre | Chaîne | Lien | Ce qu'on y voit |
 |---|---|---|---|
-| Musee Honme (Palais Royal) in Porto-Novo, Benin | à confirmer | [youtube.com/watch?v=dZ8rmt6cYkU](https://www.youtube.com/watch?v=dZ8rmt6cYkU) | Visite guidée du palais |
-| Festival des Masques à Porto-Novo : une procession finale grandiose… | à confirmer | [youtube.com/watch?v=-nt9Rgm_Efc](https://www.youtube.com/watch?v=-nt9Rgm_Efc) | Procession finale 2025 |
-| Benin hosts mask festival amid growing interest in country's cultural heritage | AP (selon résultats) | [youtube.com/watch?v=K_1hJZ51B2E](https://www.youtube.com/watch?v=K_1hJZ51B2E) | Reportage international 2025 |
-| Bénin : le festival annuel des masques attire les foules à Porto-Novo | à confirmer | [youtube.com/watch?v=lNonSlTvajw](https://www.youtube.com/watch?v=lNonSlTvajw) | Foule, parades |
-| Festival des masques : le Guèlèdè toujours fascinant | à confirmer | [youtube.com/watch?v=gQxDzZsSMpI](https://www.youtube.com/watch?v=gQxDzZsSMpI) | Focus Gèlèdè (patrimoine UNESCO) |
+| Musee Honme (Palais Royal) in Porto-Novo, Benin | Xtreme CollectionS ✅ | [youtube.com/watch?v=dZ8rmt6cYkU](https://www.youtube.com/watch?v=dZ8rmt6cYkU) | Visite guidée du palais |
+| Festival des Masques à Porto-Novo : une procession finale grandiose… | Présidence Bénin ✅ | [youtube.com/watch?v=-nt9Rgm_Efc](https://www.youtube.com/watch?v=-nt9Rgm_Efc) | Procession finale 2025 |
+| Benin hosts mask festival amid growing interest in country's cultural heritage | AP Archive ✅ | [youtube.com/watch?v=K_1hJZ51B2E](https://www.youtube.com/watch?v=K_1hJZ51B2E) | Reportage international 2025 |
+| Bénin : le festival annuel des masques attire les foules à Porto-Novo | africanews (en français) ✅ | [youtube.com/watch?v=lNonSlTvajw](https://www.youtube.com/watch?v=lNonSlTvajw) | Foule, parades |
+| Festival des masques : le Guèlèdè toujours fascinant | BENIN TV ✅ | [youtube.com/watch?v=gQxDzZsSMpI](https://www.youtube.com/watch?v=gQxDzZsSMpI) | Focus Gèlèdè (patrimoine UNESCO) |
 
 ---
 
@@ -315,11 +327,11 @@ Pistes : *Chez Monique* (auberge et restaurant, connue pour son jardin), *Abomey
 
 | Titre | Chaîne | Lien | Ce qu'on y voit |
 |---|---|---|---|
-| Royal Palaces of Abomey (UNESCO/NHK) | UNESCO / NHK | [youtube.com/watch?v=XinLxUEcYbU](https://www.youtube.com/watch?v=XinLxUEcYbU) | Documentaire de référence |
-| LES PALAIS ROYAUX D'ABOMEY & BOHICON BENIN | à confirmer | [youtube.com/watch?v=r2-xJmIv57I](https://www.youtube.com/watch?v=r2-xJmIv57I) | Visite avec guide officiel |
-| Exploring the Majestic Royal Palaces of Abomey, Benin | à confirmer | [youtube.com/watch?v=1v4Dzd4-GS4](https://www.youtube.com/watch?v=1v4Dzd4-GS4) | Vlog anglophone |
-| Voici l'un des PLUS joli palais d'Abomey, palais du roi KPENGLA | à confirmer | [youtube.com/watch?v=qssRO71SAh8](https://www.youtube.com/watch?v=qssRO71SAh8) | Palais méconnu |
-| Palais Atakinbaya : sur les traces du roi Agadja | à confirmer | [youtube.com/watch?v=xnnpnv7iy1s](https://www.youtube.com/watch?v=xnnpnv7iy1s) | Palais méconnu |
+| Royal Palaces of Abomey (UNESCO/NHK) | UNESCO ✅ | [youtube.com/watch?v=XinLxUEcYbU](https://www.youtube.com/watch?v=XinLxUEcYbU) | Documentaire de référence |
+| LES PALAIS ROYAUX D'ABOMEY & BOHICON BENIN | TRAVEL YOURSELF AU TOUR DU MONDE ✅ | [youtube.com/watch?v=r2-xJmIv57I](https://www.youtube.com/watch?v=r2-xJmIv57I) | Visite avec guide officiel |
+| Exploring the Majestic Royal Palaces of Abomey, Benin | World Wonders ✅ | [youtube.com/watch?v=1v4Dzd4-GS4](https://www.youtube.com/watch?v=1v4Dzd4-GS4) | Vlog anglophone |
+| Voici l'un des PLUS joli palais d'Abomey, palais du roi KPENGLA | Mêlossou et le Bénin révélé ✅ | [youtube.com/watch?v=qssRO71SAh8](https://www.youtube.com/watch?v=qssRO71SAh8) | Palais méconnu |
+| Palais Atakinbaya : sur les traces du roi Agadja | BENIN TV ✅ | [youtube.com/watch?v=xnnpnv7iy1s](https://www.youtube.com/watch?v=xnnpnv7iy1s) | Palais méconnu |
 
 ---
 
@@ -341,9 +353,9 @@ Pistes : *Chez Monique* (auberge et restaurant, connue pour son jardin), *Abomey
 
 | Titre | Chaîne | Lien | Ce qu'on y voit |
 |---|---|---|---|
-| Bénin : à Ganvié, les amoureux draguent en pirogue | FRANCE 24 | [youtube.com/watch?v=xa7slwrnueM](https://www.youtube.com/watch?v=xa7slwrnueM) | Reportage vivant et original |
-| Ganvié, l'époustouflante Venise d'Afrique | à confirmer | [youtube.com/watch?v=CK3sx_aTkR0](https://www.youtube.com/watch?v=CK3sx_aTkR0) | Découverte visuelle |
-| Africa's Largest FLOATING VILLAGE in BENIN REPUBLIC. GANVIE | à confirmer | [youtube.com/watch?v=8aBTbwhY_vY](https://www.youtube.com/watch?v=8aBTbwhY_vY) | Vlog anglophone, marché flottant |
+| Bénin : à Ganvié, les amoureux draguent en pirogue | FRANCE 24 ✅ | [youtube.com/watch?v=xa7slwrnueM](https://www.youtube.com/watch?v=xa7slwrnueM) | Reportage vivant et original |
+| Ganvié, l'époustouflante Venise d'Afrique | RTBF ✅ | [youtube.com/watch?v=CK3sx_aTkR0](https://www.youtube.com/watch?v=CK3sx_aTkR0) | Découverte visuelle |
+| Africa's Largest FLOATING VILLAGE in BENIN REPUBLIC. GANVIE | Lade Ibikunle ✅ | [youtube.com/watch?v=8aBTbwhY_vY](https://www.youtube.com/watch?v=8aBTbwhY_vY) | Vlog anglophone, marché flottant |
 
 ---
 
@@ -382,9 +394,9 @@ Pistes : *Chez Monique* (auberge et restaurant, connue pour son jardin), *Abomey
 
 | Titre | Chaîne | Lien | Ce qu'on y voit |
 |---|---|---|---|
-| LA BOUCHE DU ROY GRAND POPO REGION MONO BENIN avec DAHOMEY TOUR | Dahomey Tour (selon titre) | [youtube.com/watch?v=qLqN7gkw9tE](https://www.youtube.com/watch?v=qLqN7gkw9tE) | Excursion complète |
-| Circuit touristique "Grand-Popo et la Bouche du Roy" | à confirmer | [youtube.com/watch?v=bzwPyyEvxgE](https://www.youtube.com/watch?v=bzwPyyEvxgE) | Circuit commenté |
-| Grand Popo : à la rencontre des derniers bâtisseurs de pirogues du Bénin | à confirmer | [youtube.com/watch?v=dJ6vJgB27JQ](https://www.youtube.com/watch?v=dJ6vJgB27JQ) | Artisanat, érosion |
+| LA BOUCHE DU ROY GRAND POPO REGION MONO BENIN avec DAHOMEY TOUR | TRAVEL YOURSELF AU TOUR DU MONDE ✅ | [youtube.com/watch?v=qLqN7gkw9tE](https://www.youtube.com/watch?v=qLqN7gkw9tE) | Excursion complète |
+| Circuit touristique "Grand-Popo et la Bouche du Roy" | Centre Culturel OUADADA ✅ | [youtube.com/watch?v=bzwPyyEvxgE](https://www.youtube.com/watch?v=bzwPyyEvxgE) | Circuit commenté |
+| Grand Popo : à la rencontre des derniers bâtisseurs de pirogues du Bénin | Sans Filtre ✅ | [youtube.com/watch?v=dJ6vJgB27JQ](https://www.youtube.com/watch?v=dJ6vJgB27JQ) | Artisanat, érosion |
 
 ---
 
@@ -413,9 +425,9 @@ Pistes : *Chez Monique* (auberge et restaurant, connue pour son jardin), *Abomey
 
 | Titre | Chaîne | Lien | Ce qu'on y voit |
 |---|---|---|---|
-| Les Merveilles du Lac Ahémé : Aventures et Découvertes au Bénin | à confirmer | [youtube.com/watch?v=57e1agCnx1g](https://www.youtube.com/watch?v=57e1agCnx1g) | Découverte générale |
-| Village Ahémé, quand développement rime avec endogène ? | à confirmer | [youtube.com/watch?v=6qBTFNXAARs](https://www.youtube.com/watch?v=6qBTFNXAARs) | Le modèle écotouristique |
-| Mono-Bopa-Sources thermales de Possotomé et la rive ouest du Lac Ahémé | à confirmer | [youtube.com/watch?v=UH9NxEU4Po4](https://www.youtube.com/watch?v=UH9NxEU4Po4) | Sources thermales |
+| Les Merveilles du Lac Ahémé : Aventures et Découvertes au Bénin | Sweet Benin ✅ | [youtube.com/watch?v=57e1agCnx1g](https://www.youtube.com/watch?v=57e1agCnx1g) | Découverte générale |
+| Village Ahémé, quand développement rime avec endogène ? | sandga75 ✅ | [youtube.com/watch?v=6qBTFNXAARs](https://www.youtube.com/watch?v=6qBTFNXAARs) | Le modèle écotouristique |
+| Mono-Bopa-Sources thermales de Possotomé et la rive ouest du Lac Ahémé | MONDE TV Benin ✅ | [youtube.com/watch?v=UH9NxEU4Po4](https://www.youtube.com/watch?v=UH9NxEU4Po4) | Sources thermales |
 
 ---
 
@@ -446,10 +458,10 @@ Pistes : *Chez Monique* (auberge et restaurant, connue pour son jardin), *Abomey
 
 | Titre | Chaîne | Lien | Ce qu'on y voit |
 |---|---|---|---|
-| À Dassa-Zoumè : Randonnée et découvertes au cœur des 41 collines | à confirmer | [youtube.com/watch?v=lNAro-R_HAY](https://www.youtube.com/watch?v=lNAro-R_HAY) | Randonnée dans les collines |
-| Le Centre Okuta : une caverne d'art, de culture et de loisirs à Dassa-Zoumè | à confirmer | [youtube.com/watch?v=IEKz_V4Vpx8](https://www.youtube.com/watch?v=IEKz_V4Vpx8) | Lieu insolite |
-| Scènes du Bénin : bienvenue à Dassa, la cité des 41 collines ! | à confirmer | [youtube.com/watch?v=BNRUTjg67Do](https://www.youtube.com/watch?v=BNRUTjg67Do) | Portrait de ville |
-| Pèlerinage national de Dassa-Zoumè 2025 : messe d'ouverture… | à confirmer | [youtube.com/watch?v=BXC9Uul57eo](https://www.youtube.com/watch?v=BXC9Uul57eo) | Le pèlerinage (direct) |
+| À Dassa-Zoumè : Randonnée et découvertes au cœur des 41 collines | BENIN à la Carte ✅ | [youtube.com/watch?v=lNAro-R_HAY](https://www.youtube.com/watch?v=lNAro-R_HAY) | Randonnée dans les collines |
+| Le Centre Okuta : une caverne d'art, de culture et de loisirs à Dassa-Zoumè | BENIN à la Carte ✅ | [youtube.com/watch?v=IEKz_V4Vpx8](https://www.youtube.com/watch?v=IEKz_V4Vpx8) | Lieu insolite |
+| Scènes du Bénin : bienvenue à Dassa, la cité des 41 collines ! | BENIN TV ✅ | [youtube.com/watch?v=BNRUTjg67Do](https://www.youtube.com/watch?v=BNRUTjg67Do) | Portrait de ville |
+| Pèlerinage national de Dassa-Zoumè 2025 : messe d'ouverture… | Lumen Christi TV Bénin ✅ | [youtube.com/watch?v=BXC9Uul57eo](https://www.youtube.com/watch?v=BXC9Uul57eo) | Le pèlerinage (direct) |
 
 ---
 
@@ -460,7 +472,7 @@ Pistes : *Chez Monique* (auberge et restaurant, connue pour son jardin), *Abomey
 - **Fête de l'igname** (fiche détaillée) : née de la fête patronale de 1952, enrichie d'un volet rituel en 2006 par le roi Tossoh Gbaguidi XIII. Igname pilée (« agoun »), bouillie, frite sur les stands ; soirée d'animations (Loterie nationale, 2025). Date habituelle : 15 août ; un lecteur signale le 14 août dans certaines éditions. ✅ / date 2027 = habituelle.
 - **Palais royal des Gbaguidi**. ❓
 - **Fétiche de Dankoli** (site vodun réputé, sur la route du Nord) : **non trouvé dans les sources indexées**. ❓ À vérifier avant de le retenir.
-- Vidéo : « DJOUGOU SAVALOU & DASSA ZOUME BENIN » ([lien](https://m.youtube.com/watch?v=PNOm2bKykH0)), chaîne à confirmer.
+- Vidéo : « DJOUGOU SAVALOU & DASSA ZOUME BENIN » ([lien](https://www.youtube.com/watch?v=PNOm2bKykH0)), TRAVEL YOURSELF AU TOUR DU MONDE ✅.
 
 ---
 
@@ -497,11 +509,11 @@ Rédigé à partir des conseils officiels datés : France (zone rouge Pendjari e
 
 | Titre | Chaîne | Lien | Ce qu'on y voit |
 |---|---|---|---|
-| Travel Benin Republic: Exploring the waterfall and Tata Sombas in Natitingou #ZeeGoes | ZeeGoes (selon titre) | [youtube.com/watch?v=-R2AyqJJTpU](https://www.youtube.com/watch?v=-R2AyqJJTpU) | Kota + Tata Somba |
-| LES CHUTES DE LA KOTA & NATITINGOU BENIN | à confirmer | [youtube.com/watch?v=vcyFBNmpGUk](https://www.youtube.com/watch?v=vcyFBNmpGUk) | Les chutes |
-| Hôtel Tata Somba : Luxe et Sérénité au Cœur de Natitingou | à confirmer | [youtube.com/watch?v=l0j8MtJV6Iw](https://www.youtube.com/watch?v=l0j8MtJV6Iw) | L'hôtel |
-| Tata Somba - Benin | à confirmer | [youtube.com/watch?v=bgHFeVQTfDk](https://www.youtube.com/watch?v=bgHFeVQTfDk) | Architecture |
-| Le parc national de la Pendjari reprend vie au Bénin | à confirmer | [youtube.com/watch?v=gA4SLdQEPzw](https://www.youtube.com/watch?v=gA4SLdQEPzw) | Pour l'encadré Pendjari |
+| Travel Benin Republic: Exploring the waterfall and Tata Sombas in Natitingou #ZeeGoes | ZeeGoes ✅ | [youtube.com/watch?v=-R2AyqJJTpU](https://www.youtube.com/watch?v=-R2AyqJJTpU) | Kota + Tata Somba |
+| LES CHUTES DE LA KOTA & NATITINGOU BENIN | TRAVEL YOURSELF AU TOUR DU MONDE ✅ | [youtube.com/watch?v=vcyFBNmpGUk](https://www.youtube.com/watch?v=vcyFBNmpGUk) | Les chutes |
+| Hôtel Tata Somba : Luxe et Sérénité au Cœur de Natitingou | Sweet Benin ✅ | [youtube.com/watch?v=l0j8MtJV6Iw](https://www.youtube.com/watch?v=l0j8MtJV6Iw) | L'hôtel |
+| Tata Somba - Benin | Oscar Wagenmans ✅ | [youtube.com/watch?v=bgHFeVQTfDk](https://www.youtube.com/watch?v=bgHFeVQTfDk) | Architecture |
+| Le parc national de la Pendjari reprend vie au Bénin | VOA Afrique ✅ | [youtube.com/watch?v=gA4SLdQEPzw](https://www.youtube.com/watch?v=gA4SLdQEPzw) | Pour l'encadré Pendjari |
 
 ---
 
@@ -511,7 +523,21 @@ Rédigé à partir des conseils officiels datés : France (zone rouge Pendjari e
 
 - **Gaani** (fiche détaillée) : origine liée à une adaptation locale du Mawlid (naissance du Prophète), **sa date change donc chaque année**. Déroulé 2026 : sortie des tambours sacrés le mardi 25 août, grande parade équestre et procession royale le 26, audience royale de clôture (Kayessi) le 27. Depuis 2026, organisation prise en charge par l'État ; nouvelle arène de 3 500 places ; ouverture en présence du président Romuald Wadagni. Le Donkonrou (Nouvel An traditionnel, 23-25 juin 2026) ouvre le cycle des fêtes du Borgou. ✅ / **date 2027 non annoncée**.
 - Hébergement : offre très limitée ; base conseillée à **Parakou** (≈115 km). ❓
-- Vidéos : « Bénin : La Gaani identité culturelle des Baatonu » ([lien](https://www.youtube.com/watch?v=cRvpR_zxOSc)) ; « GAANI FESTIVAL 2026 » ([lien](https://www.youtube.com/watch?v=0mq7v6C2WOA)) ; « Gaani Festival of Bariba People, Nikki » ([lien](https://www.youtube.com/watch?v=abHtJsAbG9w)). Chaînes à confirmer. Brut Afrique a publié deux vidéos sur la Gaani (sur brut.media).
+- Vidéos : « Bénin : La Gaani identité culturelle des Baatonu », AfrikaTV ✅ ([lien](https://www.youtube.com/watch?v=cRvpR_zxOSc)) ; « Gaani Festival of Bariba People, Nikki », Barefoot Goddess ✅ ([lien](https://www.youtube.com/watch?v=abHtJsAbG9w)). Brut Afrique a publié deux vidéos sur la Gaani (sur brut.media).
+
+---
+
+### CHAPITRE 12 — KÉTOU (1 page) — *ajouté le 01/12/2026*
+
+**Angle d'ouverture** : l'une des plus anciennes cités yoruba du Bénin, à ≈140 km de Cotonou, près du Nigeria. Une porte fortifiée qui était autrefois l'unique entrée du royaume.
+
+| Lieu | Ce qui le rend particulier | Statut | Maps |
+|---|---|---|---|
+| **Porte d'Akaba Idena** (musée) | Porte fortifiée, dite « magique », ancienne entrée unique du royaume | 🕒 (une source) | [Lien](https://www.google.com/maps/search/?api=1&query=Akaba+Idena+Ketou) |
+| **Palais royal de Kétou** | Organisation politique traditionnelle yoruba | 🕒 | [Lien](https://www.google.com/maps/search/?api=1&query=Palais+royal+Ketou) |
+| **Marché d'Assena** | L'un des plus grands marchés de la région | 🕒 | [Lien](https://www.google.com/maps/search/?api=1&query=Marche+Ketou) |
+
+Hébergement, restaurants, événements et vidéos : **à rechercher en priorité à l'étape 2** (aucune vidéo pertinente trouvée à ce jour).
 
 ---
 
@@ -563,9 +589,10 @@ Numéros utiles, offices de tourisme, crédits photographiques, sources et dates
 | Ch. 9 Savalou | 1 |
 | Ch. 10 Natitingou et le pays Somba | 4 |
 | Ch. 11 Nikki | 1 |
+| Ch. 12 Kétou | 1 |
 | Circuits | 3 |
 | Informations utiles, conclusion, crédits et sources | 2 |
-| **Total** | **48** (2 pages de marge) |
+| **Total** | **49** (1 page de marge) |
 
 Si la décision n° 1 conduit à retirer le Nord : 5 pages libérées, à redistribuer (ex. Kétou en chapitre court, Cotonou et Ouidah enrichis).
 
