@@ -1,0 +1,74 @@
+{
+ "cotonou": {
+  "name": "Cotonou",
+  "lat": 6.3676953,
+  "lon": 2.4252507,
+  "osm": "Cotonou, Littoral, Bénin"
+ },
+ "ouidah": {
+  "name": "Ouidah",
+  "lat": 6.3666147,
+  "lon": 2.0853599,
+  "osm": "Ouidah, Atlantique, Bénin"
+ },
+ "portonovo": {
+  "name": "Porto-Novo",
+  "lat": 6.4990718,
+  "lon": 2.6253361,
+  "osm": "Porto-Novo, Porto Novo, Ouémé, Bénin"
+ },
+ "abomey": {
+  "name": "Abomey",
+  "lat": 7.1820012,
+  "lon": 1.993632,
+  "osm": "Abomey, Zou, Bénin"
+ },
+ "calavi": {
+  "name": "Abomey-Calavi",
+  "lat": 6.4538637,
+  "lon": 2.354245,
+  "osm": "Abomey-Calavi, Atlantique, Bénin"
+ },
+ "grandpopo": {
+  "name": "Grand-Popo",
+  "lat": 6.2763745,
+  "lon": 1.8067199,
+  "osm": "Grand-Popo, Mono, Bénin"
+ },
+ "possotome": {
+  "name": "Possotomè",
+  "lat": 6.521662,
+  "lon": 1.9681247,
+  "osm": "Possotomè, Bopa, Mono, Bénin"
+ },
+ "dassa": {
+  "name": "Dassa-Zoumè",
+  "lat": 7.7815402,
+  "lon": 2.183606,
+  "osm": "Dassa-Zoumé, Collines, Bénin"
+ },
+ "savalou": {
+  "name": "Savalou",
+  "lat": 7.9297324,
+  "lon": 1.9780951,
+  "osm": "Savalou, Collines, Bénin"
+ },
+ "natitingou": {
+  "name": "Natitingou",
+  "lat": 10.3051511,
+  "lon": 1.3808554,
+  "osm": "Natitingou, Atakora, Bénin"
+ },
+ "nikki": {
+  "name": "Nikki",
+  "lat": 9.9363383,
+  "lon": 3.2085658,
+  "osm": "Nikki, Borgou, Bénin"
+ },
+ "ketou": {
+  "name": "Kétou",
+  "lat": 7.3604193,
+  "lon": 2.6024222,
+  "osm": "Kétou, Plateau, Bénin"
+ }
+}

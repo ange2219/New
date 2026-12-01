@@ -1,0 +1,43 @@
+cot_amazone_hero cotonou 9
+cot_amazone cotonou 8
+cot_etoile cotonou 36
+cot_cathedrale cotonou2 9
+cot_fidjrosse cotonou2 22
+cot_dantokpa cotonou2 34
+oui_porte_hero ouidah 10
+oui_route ouidah 4
+oui_porte ouidah 8
+oui_pythons ouidah 27
+oui_vodun ouidah 7
+cot_weloveya ouidah2 5
+circuit_fetes ouidah2 26
+intro_change cotonou 13
+gan_hero sud 14
+pn_hero masques 26
+pn_mosquee masques 28
+pn_masques masques 22
+pn_ethno masques 2
+pn_honme pn2 0
+pn_dasilva pn2 20
+abo_hero abomey 22
+abo_palais abomey 23
+abo_bas_relief abomey 24
+abo_kpengla abomey 27
+gp_hero cote 4
+gp_bouche cote 12
+pos_hero ahem 1
+das_hero ahem 22
+nat_hero nord 14
+nat_tata nord 15
+nat_musee nord 11
+nat_koussou nord 34
+nik_hero nord2 33
+sav_hero ahem 24
+cover cote 22
+ket_hero title:Gèlèdé masked dancer, Kétou, Benin.jpg
+cot_bioguera manquants 0
+oui_zinsou manquants 39
+oui_kpasse title:Forêt sacrée de Kpassè 01.jpg
+oui_fort title:Fort Portugais - Musée de Ouidah.jpg
+abo_agongointo title:Entrée d'un souterrain à Agongointo.jpg
+nat_kota title:Au cœur des chutes de KOTA de Natitingou 01.jpg

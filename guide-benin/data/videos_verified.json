@@ -1,0 +1,460 @@
+{
+ "intro": [
+  {
+   "id": "OeTbVmQ7azo",
+   "url": "https://www.youtube.com/watch?v=OeTbVmQ7azo",
+   "label": "Bénin, une autre Afrique (documentaire)",
+   "title": "Bénin, une autre Afrique - Échappées belles",
+   "channel": "Echappées belles",
+   "qr": "qr/OeTbVmQ7azo.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "7hvqxD8VZf0",
+   "url": "https://www.youtube.com/watch?v=7hvqxD8VZf0",
+   "label": "Cotonou, Ouidah, Ganvié : les trésors francophones du Bénin",
+   "title": "Cotonou, Ouidah, Ganvié : Les trésors francophones du Bénin | Destination Francophonie",
+   "channel": "TV5MONDE",
+   "qr": "qr/7hvqxD8VZf0.png",
+   "qr_ok": true,
+   "date": null
+  }
+ ],
+ "cotonou": [
+  {
+   "id": "OJ4n7oNqGVc",
+   "url": "https://www.youtube.com/watch?v=OJ4n7oNqGVc",
+   "label": "Cotonou en 2026, la ville transformée",
+   "title": "Découvrez la plus BELLE ville d'Afrique de l'Ouest : Cotonou, Bénin (2026) | sous-titres anglais",
+   "channel": "Way Back 2 Afrika",
+   "qr": "qr/OJ4n7oNqGVc.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "98wZk-LNj1M",
+   "url": "https://www.youtube.com/watch?v=98wZk-LNj1M",
+   "label": "L'Étoile Rouge vue du ciel",
+   "title": "Étoile Rouge Hyperlapse Cotonou - BENIN DRONE LAB",
+   "channel": "BÉNIN DRONE LAB",
+   "qr": "qr/98wZk-LNj1M.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "h-_1rXoSZ4g",
+   "url": "https://www.youtube.com/watch?v=h-_1rXoSZ4g",
+   "label": "WeLovEya 2025, la finale",
+   "title": "We Love Eya 2025 – Jour 2 : une finale INCROYABLE à Cotonou",
+   "channel": "ADIO OMAR",
+   "qr": "qr/h-_1rXoSZ4g.png",
+   "qr_ok": true,
+   "date": "2025-12-28"
+  },
+  {
+   "id": "DetPu1TwqJ8",
+   "url": "https://www.youtube.com/watch?v=DetPu1TwqJ8",
+   "label": "Découverte de Cotonou",
+   "title": "Voyage au Bénin: découverte de Cotonou, une ville dynamique en pleine transformation",
+   "channel": "Voyager avec Moez",
+   "qr": "qr/DetPu1TwqJ8.png",
+   "qr_ok": true,
+   "date": "2024-07-08"
+  }
+ ],
+ "ouidah": [
+  {
+   "id": "XWhK2HQaugk",
+   "url": "https://www.youtube.com/watch?v=XWhK2HQaugk",
+   "label": "Sur les traces des esclaves à Ouidah",
+   "title": "Journée en mémoire de l'esclavage : au Bénin, sur les traces des esclaves à Ouidah",
+   "channel": "FRANCE 24",
+   "qr": "qr/XWhK2HQaugk.png",
+   "qr_ok": true,
+   "date": "2021-05-10"
+  },
+  {
+   "id": "sKqq9P5hMAo",
+   "url": "https://www.youtube.com/watch?v=sKqq9P5hMAo",
+   "label": "Ouidah, cité du python royal",
+   "title": "Ouidah, cité du Python royal: entre spiritualité, histoire et renaissance 🐍👑❤️",
+   "channel": "BENIN à la Carte",
+   "qr": "qr/sKqq9P5hMAo.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "aaapmbWY45s",
+   "url": "https://www.youtube.com/watch?v=aaapmbWY45s",
+   "label": "Vodun Days 2026",
+   "title": "Vodun Days 2026 à Ouidah : le Bénin célèbre ses racines et son art",
+   "channel": "DW Afrique",
+   "qr": "qr/aaapmbWY45s.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "vYVRlbQlSg4",
+   "url": "https://www.youtube.com/watch?v=vYVRlbQlSg4",
+   "label": "Le temple des Pythons",
+   "title": "Vaudou : le temple des Pythons à Ouidah – Un Monde à part",
+   "channel": "RTBF",
+   "qr": "qr/vYVRlbQlSg4.png",
+   "qr_ok": true,
+   "date": null
+  }
+ ],
+ "portonovo": [
+  {
+   "id": "dZ8rmt6cYkU",
+   "url": "https://www.youtube.com/watch?v=dZ8rmt6cYkU",
+   "label": "Visite du musée Honmè",
+   "title": "Musee Honme (Palais Royal) in Porto-Novo, Benin",
+   "channel": "Xtreme CollectionS",
+   "qr": "qr/dZ8rmt6cYkU.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "-kOcZ8nPN2Y",
+   "url": "https://www.youtube.com/watch?v=-kOcZ8nPN2Y",
+   "label": "Festival des Masques 2026",
+   "title": "Bénin : Porto-Novo célèbre ses masques et ses traditions ancestrales",
+   "channel": "africanews (en français)",
+   "qr": "qr/-kOcZ8nPN2Y.png",
+   "qr_ok": true,
+   "date": "2026-07-27"
+  },
+  {
+   "id": "iAyA-sFhQ4A",
+   "url": "https://www.youtube.com/watch?v=iAyA-sFhQ4A",
+   "label": "La Rivière Noire d'Adjarra",
+   "title": "Découvrez la MAGNIFIQUE Rivière Noire au Bénin 🇧🇯 (sous-titres anglais)",
+   "channel": "Way Back 2 Afrika",
+   "qr": "qr/iAyA-sFhQ4A.png",
+   "qr_ok": true,
+   "date": "2026-01-11"
+  },
+  {
+   "id": "Y6J-1HVHw6M",
+   "url": "https://www.youtube.com/watch?v=Y6J-1HVHw6M",
+   "label": "Porto-Novo, la capitale",
+   "title": "Inside BENIN CAPITAL CITY Porto Novo - West Africa Travel tour Episode 13",
+   "channel": "Ludo Liu ",
+   "qr": "qr/Y6J-1HVHw6M.png",
+   "qr_ok": true,
+   "date": null
+  }
+ ],
+ "abomey": [
+  {
+   "id": "XinLxUEcYbU",
+   "url": "https://www.youtube.com/watch?v=XinLxUEcYbU",
+   "label": "Les palais royaux d'Abomey (UNESCO)",
+   "title": "Royal Palaces of Abomey (UNESCO/NHK)",
+   "channel": "UNESCO",
+   "qr": "qr/XinLxUEcYbU.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "r2-xJmIv57I",
+   "url": "https://www.youtube.com/watch?v=r2-xJmIv57I",
+   "label": "Visite guidée des palais",
+   "title": "LES PALAIS ROYAUX D'ABOMEY & BOHICON BENIN",
+   "channel": "TRAVEL YOURSELF AU TOUR DU MONDE",
+   "qr": "qr/r2-xJmIv57I.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "qssRO71SAh8",
+   "url": "https://www.youtube.com/watch?v=qssRO71SAh8",
+   "label": "Le palais du roi Kpengla",
+   "title": "Voici l'un des PLUS joli palais d'Abomey, palais du roi KPENGLA 👑🇧🇯✨",
+   "channel": "Mêlossou et le Bénin révélé",
+   "qr": "qr/qssRO71SAh8.png",
+   "qr_ok": true,
+   "date": null
+  }
+ ],
+ "calavi": [
+  {
+   "id": "CK3sx_aTkR0",
+   "url": "https://www.youtube.com/watch?v=CK3sx_aTkR0",
+   "label": "Ganvié, la Venise d'Afrique",
+   "title": "Ganvié, l'époustouflante Venise d'Afrique – Un Monde à part",
+   "channel": "RTBF",
+   "qr": "qr/CK3sx_aTkR0.png",
+   "qr_ok": true,
+   "date": "2022-06-04"
+  },
+  {
+   "id": "xa7slwrnueM",
+   "url": "https://www.youtube.com/watch?v=xa7slwrnueM",
+   "label": "À Ganvié, l'amour en pirogue",
+   "title": "Bénin : à Ganvié, les amoureux draguent en pirogue • FRANCE 24",
+   "channel": "FRANCE 24",
+   "qr": "qr/xa7slwrnueM.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "QxjKGR1TlFI",
+   "url": "https://www.youtube.com/watch?v=QxjKGR1TlFI",
+   "label": "Inside Ganvié",
+   "title": "Inside Africa's Largest Floating Village! (GANVIE)",
+   "channel": "Tayo Aina",
+   "qr": "qr/QxjKGR1TlFI.png",
+   "qr_ok": true,
+   "date": null
+  }
+ ],
+ "grandpopo": [
+  {
+   "id": "Envw00yXWXk",
+   "url": "https://www.youtube.com/watch?v=Envw00yXWXk",
+   "label": "Grand-Popo, paradis côtier",
+   "title": "Bénin à la Carte explore Grand Popo: Un paradis côtier du 229!",
+   "channel": "BENIN à la Carte",
+   "qr": "qr/Envw00yXWXk.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "qLqN7gkw9tE",
+   "url": "https://www.youtube.com/watch?v=qLqN7gkw9tE",
+   "label": "Excursion à la Bouche du Roy",
+   "title": "LA BOUCHE DU ROY GRAND POPO REGION MONO BENIN avec DAHOMEY TOUR",
+   "channel": "TRAVEL YOURSELF AU TOUR DU MONDE",
+   "qr": "qr/qLqN7gkw9tE.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "AWYri5zzYtE",
+   "url": "https://www.youtube.com/watch?v=AWYri5zzYtE",
+   "label": "La fête de la Nonvitcha",
+   "title": "Célébration Nonvitcha, Grand Popo, Benin (français)",
+   "channel": "Wademba Travel",
+   "qr": "qr/AWYri5zzYtE.png",
+   "qr_ok": true,
+   "date": "2025-05-20"
+  }
+ ],
+ "possotome": [
+  {
+   "id": "57e1agCnx1g",
+   "url": "https://www.youtube.com/watch?v=57e1agCnx1g",
+   "label": "Les merveilles du lac Ahémé",
+   "title": "Les Merveilles du Lac Ahémé : Aventures et Découvertes au Bénin / Lake Ahémé: Benin's Hidden Gem !",
+   "channel": "Sweet Benin",
+   "qr": "qr/57e1agCnx1g.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "d1DCzh4Zt0k",
+   "url": "https://www.youtube.com/watch?v=d1DCzh4Zt0k",
+   "label": "Le Village d'Hélène, lac Toho",
+   "title": "Le Village d’Hélène : Une Évasion au Bord du Lac Toho",
+   "channel": "Sweet Benin",
+   "qr": "qr/d1DCzh4Zt0k.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "UH9NxEU4Po4",
+   "url": "https://www.youtube.com/watch?v=UH9NxEU4Po4",
+   "label": "Les sources thermales de Possotomè",
+   "title": "Mono-Bopa-Sources thermales de Possotomé et  la rive ouest du Lac Ahémé.",
+   "channel": "MONDE TV Benin",
+   "qr": "qr/UH9NxEU4Po4.png",
+   "qr_ok": true,
+   "date": null
+  }
+ ],
+ "dassa": [
+  {
+   "id": "lNAro-R_HAY",
+   "url": "https://www.youtube.com/watch?v=lNAro-R_HAY",
+   "label": "Randonnée dans les 41 collines",
+   "title": "À Dassa-Zoumè : Randonnée et découvertes au cœur des 41 collines ⛰️⛪️🇧🇯",
+   "channel": "BENIN à la Carte",
+   "qr": "qr/lNAro-R_HAY.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "IEKz_V4Vpx8",
+   "url": "https://www.youtube.com/watch?v=IEKz_V4Vpx8",
+   "label": "Le Centre Okuta",
+   "title": "Le Centre Okuta : une caverne d’art, de culture et de loisirs à Dassa-Zoumè 🎨🗿🇧🇯❤️",
+   "channel": "BENIN à la Carte",
+   "qr": "qr/IEKz_V4Vpx8.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "BXC9Uul57eo",
+   "url": "https://www.youtube.com/watch?v=BXC9Uul57eo",
+   "label": "Le pèlerinage national (2025)",
+   "title": "PÈLERINAGE NATIONAL DE DASSA-ZOUME 2025 : MESSE D'OUVERTURE EN DIRECT DE LA GROTTE MARIALE.",
+   "channel": "Lumen Christi TV Bénin",
+   "qr": "qr/BXC9Uul57eo.png",
+   "qr_ok": true,
+   "date": null
+  }
+ ],
+ "savalou": [
+  {
+   "id": "N3Bg9DUxwfA",
+   "url": "https://www.youtube.com/watch?v=N3Bg9DUxwfA",
+   "label": "Fête de l'igname 2026",
+   "title": "Fête de l'igname 2026 à Savalou : une célébration placée sous le signe de la tradition ",
+   "channel": "Moka Prod",
+   "qr": "qr/N3Bg9DUxwfA.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "lRaDz6hs5Sg",
+   "url": "https://www.youtube.com/watch?v=lRaDz6hs5Sg",
+   "label": "Tradition et culture de l'igname",
+   "title": "Fête de l'igname : tradition et culture | Bénin TV | 14 août 2026",
+   "channel": "BENIN TV",
+   "qr": "qr/lRaDz6hs5Sg.png",
+   "qr_ok": true,
+   "date": null
+  }
+ ],
+ "natitingou": [
+  {
+   "id": "-R2AyqJJTpU",
+   "url": "https://www.youtube.com/watch?v=-R2AyqJJTpU",
+   "label": "Chutes et Tata Somba",
+   "title": "Travel Benin Republic: Exploring the waterfall and Tata Sombas in Natitingou #ZeeGoes",
+   "channel": "ZeeGoes",
+   "qr": "qr/-R2AyqJJTpU.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "vcyFBNmpGUk",
+   "url": "https://www.youtube.com/watch?v=vcyFBNmpGUk",
+   "label": "Les chutes de Kota",
+   "title": "LES CHUTES DE LA KOTA & NATITINGOU BENIN",
+   "channel": "TRAVEL YOURSELF AU TOUR DU MONDE",
+   "qr": "qr/vcyFBNmpGUk.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "l0j8MtJV6Iw",
+   "url": "https://www.youtube.com/watch?v=l0j8MtJV6Iw",
+   "label": "L'Hôtel Tata Somba",
+   "title": "Hôtel Tata Somba : Luxe et Sérénité au Cœur de Natitingou",
+   "channel": "Sweet Benin",
+   "qr": "qr/l0j8MtJV6Iw.png",
+   "qr_ok": true,
+   "date": null
+  }
+ ],
+ "nikki": [
+  {
+   "id": "elhkG0RJjCc",
+   "url": "https://www.youtube.com/watch?v=elhkG0RJjCc",
+   "label": "La Gaani 2025 dans la nouvelle arène",
+   "title": "GAANI 2025 À NIKKI : UNE FÊTE SPÉCIALE ET INÉDITE DANS LA NOUVELLE ARÈNE IMPÉRIALE",
+   "channel": "MPvision TV",
+   "qr": "qr/elhkG0RJjCc.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "5-24egLhB1E",
+   "url": "https://www.youtube.com/watch?v=5-24egLhB1E",
+   "label": "Echoes of Gaani, film",
+   "title": "Echoes Of Gaani | Cinematic Travel Film (NIKKI, BENIN REPUBLIC)",
+   "channel": "KENT FRAMES",
+   "qr": "qr/5-24egLhB1E.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "cRvpR_zxOSc",
+   "url": "https://www.youtube.com/watch?v=cRvpR_zxOSc",
+   "label": "La Gaani, identité des Baatonu",
+   "title": "Bénin: La Gaani identité culturelle des Baatonu",
+   "channel": "AfrikaTV",
+   "qr": "qr/cRvpR_zxOSc.png",
+   "qr_ok": true,
+   "date": "2015-01-19"
+  }
+ ],
+ "ketou": [
+  {
+   "id": "a9oYN30EJc8",
+   "url": "https://www.youtube.com/watch?v=a9oYN30EJc8",
+   "label": "Cap sur Kétou, cité yoruba",
+   "title": "Scènes du Bénin : cap sur Kétou, grande cité yoruba du Sud-Est du Bénin",
+   "channel": "BENIN TV",
+   "qr": "qr/a9oYN30EJc8.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "pnREXoxbWCQ",
+   "url": "https://www.youtube.com/watch?v=pnREXoxbWCQ",
+   "label": "Le Guèlèdè à Kétou",
+   "title": "Bénin Insolite : le Guèlèdè à Kétou avec Fatchola Lalèyè | Bénin TV | 17 août 2026",
+   "channel": "BENIN TV",
+   "qr": "qr/pnREXoxbWCQ.png",
+   "qr_ok": true,
+   "date": null
+  }
+ ],
+ "extra": [
+  {
+   "id": "qC6S_0AbVhY",
+   "url": "https://www.youtube.com/watch?v=qC6S_0AbVhY",
+   "label": "Wizkid au WeLovEya 2025",
+   "title": "Wizkid au We Love Eya 2025 : Cotonou en Délire 🔥",
+   "channel": "ADIO OMAR",
+   "qr": "qr/qC6S_0AbVhY.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "5LtKnkKZKfU",
+   "url": "https://www.youtube.com/watch?v=5LtKnkKZKfU",
+   "label": "Les Vodun Days en images",
+   "title": "Thousands Celebrate Vodun Days in Ouidah Benin",
+   "channel": "METRO TV ",
+   "qr": "qr/5LtKnkKZKfU.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "gQxDzZsSMpI",
+   "url": "https://www.youtube.com/watch?v=gQxDzZsSMpI",
+   "label": "Le Guèlèdè au Festival des Masques",
+   "title": "Festival des masques : le Guèlèdè toujours fascinant | Bénin TV | 25 juillet 2026",
+   "channel": "BENIN TV",
+   "qr": "qr/gQxDzZsSMpI.png",
+   "qr_ok": true,
+   "date": null
+  },
+  {
+   "id": "dJ6vJgB27JQ",
+   "url": "https://www.youtube.com/watch?v=dJ6vJgB27JQ",
+   "label": "Les derniers bâtisseurs de pirogues",
+   "title": "Grand Popo : à la rencontre des derniers bâtisseurs de pirogues du Bénin",
+   "channel": "Sans Filtre",
+   "qr": "qr/dJ6vJgB27JQ.png",
+   "qr_ok": true,
+   "date": null
+  }
+ ]
+}

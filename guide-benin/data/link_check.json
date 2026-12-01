@@ -1,0 +1,672 @@
+[
+ {
+  "url": "https://benin.bj/",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND benin.bj\nCall log:\n\u001b[2m  - → GET https://benin.bj/\u001b[22m\n\u001b[2m    - us"
+ },
+ {
+  "url": "https://diplomatie.belgium.be/fr/pays/benin/voyager-au-benin-conseils-aux-voyageurs/securite-generale-au-benin",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND diplomatie.belgium.be\nCall log:\n\u001b[2m  - → GET https://diplomatie.bel"
+ },
+ {
+  "url": "https://evisa.bj/",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND evisa.bj\nCall log:\n\u001b[2m  - → GET https://evisa.bj/\u001b[22m\n\u001b[2m    - us"
+ },
+ {
+  "url": "https://sofitel.accor.com/hotels/B845",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND sofitel.accor.com\nCall log:\n\u001b[2m  - → GET https://sofitel.accor.com/"
+ },
+ {
+  "url": "https://voyage.gc.ca/destinations/benin",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND voyage.gc.ca\nCall log:\n\u001b[2m  - → GET https://voyage.gc.ca/destinatio"
+ },
+ {
+  "url": "https://weloveya.sesur.bj/",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND weloveya.sesur.bj\nCall log:\n\u001b[2m  - → GET https://weloveya.sesur.bj/"
+ },
+ {
+  "url": "https://www.dhawa.com/benin/ouidah",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.dhawa.com\nCall log:\n\u001b[2m  - → GET https://www.dhawa.com/benin/ou"
+ },
+ {
+  "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/benin/conseils-aux-voyageurs-securite",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.diplomatie.gouv.fr\nCall log:\n\u001b[2m  - → GET https://www.diplomati"
+ },
+ {
+  "url": "https://www.fondation-zinsou.org/",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.fondation-zinsou.org\nCall log:\n\u001b[2m  - → GET https://www.fondati"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=Dhawa%20Ouidah",
+  "status": "recherche"
+ },
+ {
+  "url": "https://www.google.com/maps/search/?api=1&query=Haie+Vive+Cotonou",
+  "status": "recherche"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=10225508158382372424",
+  "status": 200,
+  "title": "La Bouche du Roi",
+  "final": "https://www.google.com/maps/place/La+Bouche+du+Roi/@6.2922215,1.9172859,15z/data=!3m1!4b1!4m6!3m5!1s0x10237bdb7f51f4f5:0"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=10434774604969109329",
+  "status": 200,
+  "title": "The tree of oblivion",
+  "final": "https://www.google.com/maps/place/The+tree+of+oblivion/@6.3469208,2.0867605,17z/data=!3m1!4b1!4m6!3m5!1s0x1023619e4cbe6f"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=10724088582140857459",
+  "status": 200,
+  "title": "Nyumba Lodge Grand-Popo",
+  "final": "https://www.google.com/maps/place/Nyumba+Lodge+Grand-Popo/@6.2697298,1.7878327,17z/data=!3m1!4b1!4m6!3m5!1s0x102383220aa"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=12291432065492461011",
+  "status": 200,
+  "title": "Tanéka-Koko",
+  "final": "https://www.google.com/maps/place/Tan%C3%A9ka-Koko/@9.8590341,1.4967939,17z/data=!3m1!4b1!4m6!3m5!1s0x102c61106721e5a3:0"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=12452211337529004958",
+  "status": 200,
+  "title": "Embarcadaire pour Bab's Dock",
+  "final": "https://www.google.com/maps/place/Embarcadaire+pour+Bab's+Dock/@6.3476763,2.268093,17z/data=!3m1!4b1!4m6!3m5!1s0x102359a"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=12703856402531871148",
+  "status": 200,
+  "title": "Institut Français du Bénin",
+  "final": "https://www.google.com/maps/place/Institut+Fran%C3%A7ais+du+B%C3%A9nin/@6.3527723,2.4127557,17z/data=!3m1!4b1!4m6!3m5!1s"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=12896756194400884994",
+  "status": 200,
+  "title": "La Casa Del Papa",
+  "final": "https://www.google.com/maps/place/La+Casa+Del+Papa/@6.3140053,2.0365343,17z/data=!3m1!4b1!4m9!3m8!1s0x10236136c6bd4feb:0"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=1292094597401292198",
+  "status": 200,
+  "title": "Le Village d'Hélène - Natura Resort",
+  "final": "https://www.google.com/maps/place/Le+Village+d'H%C3%A9l%C3%A8ne+-+Natura+Resort/@6.4044032,2.180566,17z/data=!3m1!4b1!4m"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=12983245721258678951",
+  "status": 200,
+  "title": "NEW LAND BEACH RESTAURANT",
+  "final": "https://www.google.com/maps/place/NEW+LAND+BEACH+RESTAURANT/@6.3504523,2.3413874,17z/data=!3m1!4b1!4m6!3m5!1s0x102357005"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=13067711119247051824",
+  "status": 200,
+  "title": "Chute De Kota",
+  "final": "https://www.google.com/maps/place/Chute+De+Kota/@10.210712,1.446067,17z/data=!3m1!4b1!4m6!3m5!1s0x102c95000675b38b:0xb55"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=13080478289443291967",
+  "status": 200,
+  "title": "Hotel Novotel Cotonou Orisha",
+  "final": "https://www.google.com/maps/place/Hotel+Novotel+Cotonou+Orisha/@6.3483196,2.4016819,17z/data=!3m1!4b1!4m9!3m8!1s0x102354"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=13469340549921585602",
+  "status": 200,
+  "title": "Fort Portugais de Ouidah",
+  "final": "https://www.google.com/maps/place/Fort+Portugais+de+Ouidah/@6.3716474,2.0763253,17z/data=!3m1!4b1!4m6!3m5!1s0x102361007e"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=13559716954835650294",
+  "status": 200,
+  "title": "PALAIS ROYAL HONME",
+  "final": "https://www.google.com/maps/place/PALAIS+ROYAL+HONME/@6.4691571,2.6248765,17z/data=!3m1!4b1!4m6!3m5!1s0x103b590062e3dbcb"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=13732664875377823664",
+  "status": 200,
+  "title": "Palais du Roi Kpengla",
+  "final": "https://www.google.com/maps/place/Palais+du+Roi+Kpengla/@7.1919902,1.9782927,17z/data=!3m1!4b1!4m6!3m5!1s0x10250514b26c3"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=13885705284962967622",
+  "status": 200,
+  "title": "Jardin des Plantes et de la Nature (JPN)",
+  "final": "https://www.google.com/maps/place/Jardin+des+Plantes+et+de+la+Nature+(JPN)/@6.4738125,2.6151875,17z/data=!3m1!4b1!4m6!3m"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=13964512324506847434",
+  "status": 200,
+  "title": "Église Catholique Grotte Notre-Dame d'Arigbo",
+  "final": "https://www.google.com/maps/place/%C3%89glise+Catholique+Grotte+Notre-Dame+d'Arigbo/@7.775309,2.186515,17z/data=!3m1!4b1"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=14757104812648741496",
+  "status": 200,
+  "title": "Parc Archaeologique d'Agongointo/ Underground village Bohicon",
+  "final": "https://www.google.com/maps/place/Parc+Archaeologique+d'Agongointo%2F+Underground+village+Bohicon/@7.1887452,2.0836546,1"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=15605564690920712592",
+  "status": 200,
+  "title": "Alexandre Sènou Adandé Ethnographic Museum",
+  "final": "https://www.google.com/maps/place/Alexandre+S%C3%A8nou+Adand%C3%A9+Ethnographic+Museum/@6.4731824,2.617385,17z/data=!3m1"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=15992587231400375472",
+  "status": 200,
+  "title": "Musée Régional de Natitingou",
+  "final": "https://www.google.com/maps/place/Mus%C3%A9e+R%C3%A9gional+de+Natitingou/@10.3106873,1.3802711,17z/data=!3m1!4b1!4m6!3m5"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=16052817551192876003",
+  "status": 200,
+  "title": "MAISON ROUGE COTONOU",
+  "final": "https://www.google.com/maps/place/MAISON+ROUGE+COTONOU/@6.347515,2.3908822,17z/data=!3m1!4b1!4m9!3m8!1s0x10235425670487f"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=16108930689688244206",
+  "status": 200,
+  "title": "Grande Mosquée de Porto Novo",
+  "final": "https://www.google.com/maps/place/Grande+Mosqu%C3%A9e+de+Porto+Novo/@6.4711969,2.6278872,17z/data=!3m1!4b1!4m6!3m5!1s0x1"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=16154925476661390087",
+  "status": 200,
+  "title": "Place de l'amazone",
+  "final": "https://www.google.com/maps/place/Place+de+l'amazone/@6.3489482,2.4075481,17z/data=!3m1!4b1!4m6!3m5!1s0x1023558e21b47881"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=16184906720093436662",
+  "status": 200,
+  "title": "Hotel Chez Théo",
+  "final": "https://www.google.com/maps/place/Hotel+Chez+Th%C3%A9o/@6.53268,1.9708641,17z/data=!3m1!4b1!4m9!3m8!1s0x10248fc23c63a619"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=16637227443368754084",
+  "status": 200,
+  "title": "Kossoucoingou",
+  "final": "https://www.google.com/maps/place/Kossoucoingou,+B%C3%A9nin/@10.1835164,1.202223,16z/data=!3m1!4b1!4m6!3m5!1s0x102b61eee"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=1666100778618109253",
+  "status": 200,
+  "title": "AWALE PLAGE",
+  "final": "https://www.google.com/maps/place/AWALE+PLAGE/@6.270213,1.786942,17z/data=!3m1!4b1!4m9!3m8!1s0x1023848456bec5fd:0x171f2d"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=16720133537987696622",
+  "status": 200,
+  "title": "Sofitel Cotonou Marina Hotel & Spa",
+  "final": "https://www.google.com/maps/place/Sofitel+Cotonou+Marina+Hotel+%26+Spa/@6.3495485,2.3936833,17z/data=!3m1!4b1!4m9!3m8!1s"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=17213606942850381150",
+  "status": 200,
+  "title": "Basilique Immaculée Conception",
+  "final": "https://www.google.com/maps/place/Basilique+Immacul%C3%A9e+Conception/@6.3605601,2.0849035,17z/data=!3m1!4b1!4m6!3m5!1s0"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=17231063472021178168",
+  "status": 200,
+  "title": "Alôzô",
+  "final": "https://www.google.com/maps/place/Al%C3%B4z%C3%B4/@6.361132,2.085113,17z/data=!3m1!4b1!4m6!3m5!1s0x10236100204dc32d:0xef"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=17439064055071210497",
+  "status": 200,
+  "title": "Klik Klak Appart Hôtel & Restaurant The Park",
+  "final": "https://www.google.com/maps/place/Klik+Klak+Appart+H%C3%B4tel+%26+Restaurant+The+Park/@6.3690019,2.4063515,17z/data=!3m1"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=1809884934161440198",
+  "status": 200,
+  "title": "Restaurant Chez Maman Bénin",
+  "final": "https://www.google.com/maps/place/Restaurant+Chez+Maman+B%C3%A9nin/@6.3624633,2.4225517,17z/data=!3m1!4b1!4m6!3m5!1s0x10"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=1956656549530370424",
+  "status": 200,
+  "title": "Chez Monique",
+  "final": "https://www.google.com/maps/place/Chez+Monique/@7.1969375,1.9803125,17z/data=!3m1!4b1!4m9!3m8!1s0x102505716ba51b7f:0x1b2"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=214534039871295985",
+  "status": 200,
+  "title": "Place GOHO",
+  "final": "https://www.google.com/maps/place/Place+GOHO/@7.1842529,2.0078158,17z/data=!3m1!4b1!4m6!3m5!1s0x10251b67f50a8e5f:0x2fa2d"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=2146857157866187133",
+  "status": 200,
+  "title": "Forêt sacrée de Kpassè",
+  "final": "https://www.google.com/maps/place/For%C3%AAt+sacr%C3%A9e+de+Kpass%C3%A8/@6.3653415,2.0958514,15z/data=!3m1!4b1!4m6!3m5!1"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=2318494941465088664",
+  "status": 200,
+  "title": "Millenium Popo Beach Hotel",
+  "final": "https://www.google.com/maps/place/Millenium+Popo+Beach+Hotel/@6.2518431,1.6979677,17z/data=!3m1!4b1!4m9!3m8!1s0x1023853e"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=2368031645290726135",
+  "status": 200,
+  "title": "Musée historique d’Abomey",
+  "final": "https://www.google.com/maps/place/Mus%C3%A9e+historique+d%E2%80%99Abomey/@7.1863091,1.9943789,17z/data=!3m1!4b1!4m6!3m5!"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=2434167318907198463",
+  "status": 200,
+  "title": "Hôtel Village Ahémé",
+  "final": "https://www.google.com/maps/place/H%C3%B4tel+Village+Ah%C3%A9m%C3%A9/@6.5287961,1.9691306,17z/data=!3m1!4b1!4m9!3m8!1s0x"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=2525982962687309080",
+  "status": 200,
+  "title": "Monument Bio Guera",
+  "final": "https://www.google.com/maps/place/Monument+Bio+Guera/@6.3501411,2.3874892,17z/data=!3m1!4b1!4m6!3m5!1s0x102355171114ca63"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=2981122893347405087",
+  "status": 200,
+  "title": "RIVIÈRE NOIRE BÉNIN 🇧🇯 ADJARRA 📍",
+  "final": "https://www.google.com/maps/place/RIVI%C3%88RE+NOIRE+B%C3%89NIN+%F0%9F%87%A7%F0%9F%87%AF+ADJARRA+%F0%9F%93%8D/@6.5358799"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=3193141182529381774",
+  "status": 200,
+  "title": "Jardin Mathieu KEREKOU",
+  "final": "https://www.google.com/maps/place/Jardin+Mathieu+KEREKOU/@6.3519022,2.4298272,17z/data=!3m1!4b1!4m6!3m5!1s0x102355004718"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=3203538581485815121",
+  "status": 200,
+  "title": "Musée da Silva",
+  "final": "https://www.google.com/maps/place/Mus%C3%A9e+da+Silva/@6.4708524,2.6205004,17z/data=!3m1!4b1!4m6!3m5!1s0x103b59e22362224"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=3288720653075508175",
+  "status": 200,
+  "title": "Kolè",
+  "final": "https://www.google.com/maps/place/Kol%C3%A8/@6.3696886,2.08602,17z/data=!3m1!4b1!4m6!3m5!1s0x1023618d5f10098f:0x2da3e202"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=329939920248445830",
+  "status": 200,
+  "title": "Porte du non retour",
+  "final": "https://www.google.com/maps/place/Porte+du+non+retour/@6.3241175,2.0891465,17z/data=!3m1!4b1!4m6!3m5!1s0x10236100499c24d"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=3714213804383433752",
+  "status": 200,
+  "title": "Embarcadère d'Abomey-Calavi",
+  "final": "https://www.google.com/maps/place/Embarcad%C3%A8re+d'Abomey-Calavi/@6.4473912,2.3602095,17z/data=!3m1!4b1!4m6!3m5!1s0x10"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=3727862073961908597",
+  "status": 200,
+  "title": "Cathédrale Notre-Dame-de-Miséricorde de Cotonou",
+  "final": "https://www.google.com/maps/place/Cath%C3%A9drale+Notre-Dame-de-Mis%C3%A9ricorde+de+Cotonou/@6.3563429,2.4391667,17z/dat"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=376785398491928227",
+  "status": 200,
+  "title": "Espace Culturel Le Centre",
+  "final": "https://www.google.com/maps/place/Espace+Culturel+Le+Centre/@6.3862253,2.3183001,17z/data=!3m1!4b1!4m6!3m5!1s0x1024a9b04"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=4468079343464564174",
+  "status": 200,
+  "title": "3.14 Atelier",
+  "final": "https://www.google.com/maps/place/3.14+Atelier/@6.3564886,2.3962539,17z/data=!3m1!4b1!4m6!3m5!1s0x10235535fb651121:0x3e0"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=4600482973443451921",
+  "status": 200,
+  "title": "La Cabane du Pêcheur",
+  "final": "https://www.google.com/maps/place/La+Cabane+du+P%C3%AAcheur/@6.3499906,2.342873,17z/data=!3m1!4b1!4m6!3m5!1s0x102356fd44"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=4682010702523294545",
+  "status": 200,
+  "title": "Abomey Events Hotel",
+  "final": "https://www.google.com/maps/place/Abomey+Events+Hotel/@7.1785795,1.9899511,17z/data=!3m1!4b1!4m9!3m8!1s0x10251b002cf464b"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=4734022720532934842",
+  "status": 200,
+  "title": "Boukombé",
+  "final": "https://www.google.com/maps/place/Boukomb%C3%A9,+B%C3%A9nin/@10.1844269,1.0964441,15z/data=!3m1!4b1!4m6!3m5!1s0x102b6662"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=4936021302454544070",
+  "status": 200,
+  "title": "Native Hotels Ouidah",
+  "final": "https://www.google.com/maps/place/Native+Hotels+Ouidah/@6.3553466,2.0743288,17z/data=!3m1!4b1!4m9!3m8!1s0x10236136726e9c"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=50312784261054406",
+  "status": 200,
+  "title": "Golden Tulip Le Diplomate Cotonou",
+  "final": "https://www.google.com/maps/place/Golden+Tulip+Le+Diplomate+Cotonou/@6.3489154,2.4034322,17z/data=!3m1!4b1!4m9!3m8!1s0x1"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=5033487913583651220",
+  "status": 200,
+  "title": "Ganvié",
+  "final": "https://www.google.com/maps/place/Ganvi%C3%A9,+B%C3%A9nin/@6.4704963,2.4122715,16z/data=!3m1!4b1!4m6!3m5!1s0x1024ab9f452"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=5190998331066978566",
+  "status": 200,
+  "title": "Centre culturel et Touristique OKUTA",
+  "final": "https://www.google.com/maps/place/Centre+culturel+et+Touristique+OKUTA/@7.7810607,2.1828832,17z/data=!3m1!4b1!4m6!3m5!1s"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=5269382508263400954",
+  "status": 200,
+  "title": "L'Ami by Georgiana Viou",
+  "final": "https://www.google.com/maps/place/L'Ami+by+Georgiana+Viou/@6.3500315,2.3936289,17z/data=!3m1!4b1!4m6!3m5!1s0x102355160df"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=5791323529405721012",
+  "status": 200,
+  "title": "Villa Ajavon",
+  "final": "https://www.google.com/maps/place/Villa+Ajavon/@6.3617539,2.0853614,17z/data=!3m1!4b1!4m6!3m5!1s0x1023619fef1d9047:0x505"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=588300582669527846",
+  "status": 200,
+  "title": "Mémorial Zoungbodji",
+  "final": "https://www.google.com/maps/place/M%C3%A9morial+Zoungbodji,+B%C3%A9nin/@6.3396958,2.0892291,17z/data=!3m1!4b1!4m6!3m5!1s"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=6630423557643770346",
+  "status": 200,
+  "title": "Hôtel Tata Somba",
+  "final": "https://www.google.com/maps/place/H%C3%B4tel+Tata+Somba/@10.3091173,1.3735244,17z/data=!3m1!4b1!4m9!3m8!1s0x102cbcd0e00d"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=7394585134592733277",
+  "status": 200,
+  "title": "Centre de Promotion de l'Artisanat",
+  "final": "https://www.google.com/maps/place/Centre+de+Promotion+de+l'Artisanat,+Cotonou,+B%C3%A9nin/@6.3593432,2.4187437,17z/data="
+ },
+ {
+  "url": "https://www.google.com/maps?cid=7673010287077898003",
+  "status": 200,
+  "title": "Centre Régional Songhaï",
+  "final": "https://www.google.com/maps/place/Centre+R%C3%A9gional+Songha%C3%AF/@6.4994544,2.6147924,17z/data=!3m1!4b1!4m6!3m5!1s0x1"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=7779689310115619409",
+  "status": 200,
+  "title": "Temple des Pythons",
+  "final": "https://www.google.com/maps/place/Temple+des+Pythons/@6.3595647,2.0851368,17z/data=!3m1!4b1!4m6!3m5!1s0x10236175a09266cd"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=7783849281956415603",
+  "status": 200,
+  "title": "Lion Bar",
+  "final": "https://www.google.com/maps/place/Lion+Bar/@6.2748644,1.8093628,17z/data=!3m1!4b1!4m6!3m5!1s0x1023828acea8eb09:0x6c05c9a"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=8078615864873547921",
+  "status": 200,
+  "title": "Place aux enchères (place Chacha)",
+  "final": "https://www.google.com/maps/place/Place+aux+ench%C3%A8res+(place+Chacha)/@6.3584067,2.0859508,17z/data=!3m1!4b1!4m6!3m5!"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=8342964480434057708",
+  "status": 200,
+  "title": "Etoile rouge",
+  "final": "https://www.google.com/maps/place/Etoile+rouge,+Ave+de+la+Victoire,+Cotonou,+B%C3%A9nin/@6.3714947,2.4097945,17z/data=!3"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=8867778976012429043",
+  "status": 200,
+  "title": "Hakuna Matata Restaurant Grillade Ouidah",
+  "final": "https://www.google.com/maps/place/Hakuna+Matata+Restaurant+Grillade+Ouidah/@6.3506875,2.0934375,17z/data=!3m1!4b1!4m6!3m"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=9181791147460890510",
+  "status": 200,
+  "title": "Marché Dantokpa du Bénin",
+  "final": "https://www.google.com/maps/place/March%C3%A9+Dantokpa+du+B%C3%A9nin/@6.3719445,2.4347621,17z/data=!3m1!4b1!4m6!3m5!1s0x"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=9367269440758172692",
+  "status": 200,
+  "title": "AZALAÏ HOTEL COTONOU",
+  "final": "https://www.google.com/maps/place/AZALA%C3%8F+HOTEL+COTONOU/@6.3521381,2.4361002,17z/data=!3m1!4b1!4m9!3m8!1s0x102354e42"
+ },
+ {
+  "url": "https://www.google.com/maps?cid=9669214327404875091",
+  "status": 200,
+  "title": "Plage de Fidjrossè",
+  "final": "https://www.google.com/maps/place/Plage+de+Fidjross%C3%A8/@6.3483034,2.3666226,17z/data=!3m1!4b1!4m6!3m5!1s0x10235700251"
+ },
+ {
+  "url": "https://www.gouv.bj/",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.gouv.bj\nCall log:\n\u001b[2m  - → GET https://www.gouv.bj/\u001b[22m\n\u001b[2m  "
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=-R2AyqJJTpU",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=-kOcZ8nPN2Y",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=5-24egLhB1E",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=57e1agCnx1g",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=5LtKnkKZKfU",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=7hvqxD8VZf0",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=98wZk-LNj1M",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=AWYri5zzYtE",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=BXC9Uul57eo",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=CK3sx_aTkR0",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=DetPu1TwqJ8",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=Envw00yXWXk",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=IEKz_V4Vpx8",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=N3Bg9DUxwfA",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=OJ4n7oNqGVc",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=OeTbVmQ7azo",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=QxjKGR1TlFI",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=UH9NxEU4Po4",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=XWhK2HQaugk",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=XinLxUEcYbU",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=Y6J-1HVHw6M",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=a9oYN30EJc8",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=aaapmbWY45s",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=d1DCzh4Zt0k",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=dJ6vJgB27JQ",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=dZ8rmt6cYkU",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=elhkG0RJjCc",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=gQxDzZsSMpI",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=h-_1rXoSZ4g",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=iAyA-sFhQ4A",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=l0j8MtJV6Iw",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=lNAro-R_HAY",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=lRaDz6hs5Sg",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=pnREXoxbWCQ",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=qC6S_0AbVhY",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=qLqN7gkw9tE",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=qssRO71SAh8",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=r2-xJmIv57I",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=sKqq9P5hMAo",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=vYVRlbQlSg4",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=vcyFBNmpGUk",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=xa7slwrnueM",
+  "status": "ERREUR",
+  "error": "Error: apiRequestContext.get: getaddrinfo ENOTFOUND www.youtube.com\nCall log:\n\u001b[2m  - → GET https://www.youtube.com/oemb"
+ }
+]
