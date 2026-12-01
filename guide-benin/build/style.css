@@ -175,3 +175,4 @@ img.cover { width: 100%; height: 100%; object-fit: cover; display: block; }
 .compact .warn { padding: 9px 13px; font-size: 12.2px; margin-top: 10px; }
 .compact .text { padding: 48px 56px 60px 56px; }
 .compact .minimap { width: 76px; top: 40px; }
+.compact .qr img { width: 104px; height: 104px; }

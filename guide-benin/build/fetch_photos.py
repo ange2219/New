@@ -41,7 +41,7 @@ for parts in sel:
     dest = os.path.join(BASE, "img", key + ".jpg")
     if key in photos and photos[key]["title"] == r["title"] and os.path.exists(dest):
         continue
-    width = 1920 if r["w"] >= 1920 else 1280
+    width = 1920 if r["w"] >= 1920 else (1280 if r["w"] > 1400 else 960)
     url = re.sub(r"/\d+px-", f"/{width}px-", r["thumb"])
     try:
         data = fetch(url)

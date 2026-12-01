@@ -94,7 +94,8 @@ CAPTIONS = {
  "abo_hero": "Palais royaux d'Abomey", "abo_palais": "Cour des palais royaux d'Abomey", "abo_bas_relief": "Bas-reliefs des palais d'Abomey", "abo_kpengla": "Palais royaux d'Abomey",
  "gp_hero": "Plage de Grand-Popo", "gp_bouche": "Barque à la Bouche du Roy", "pos_hero": "Pirogue sur le lac Ahémé à Guézin", "das_hero": "Dassa-Zoumè vue des collines",
  "sav_hero": "Le site vodun de Dankoli, Savalou", "nat_hero": "Tata somba dans l'Atacora", "nat_tata": "Tata somba près de Natitingou", "nat_musee": "Musée Kaba, Natitingou",
- "nat_koussou": "Panorama depuis Koussoukoingou", "nik_hero": "Salutations lors de la Gaani 2026, Nikki", "ket_hero": "Danseur gèlèdè masqué, Kétou",
+ "nat_koussou": "Panorama depuis Koussoukoingou", "oui_kpasse": "Forêt sacrée de Kpassè, Ouidah", "oui_fort": "Le Fort portugais, Ouidah",
+ "abo_agongointo": "Entrée d'un souterrain, Agongointo (Bohicon)", "nat_kota": "Les chutes de Kota, Natitingou", "nik_hero": "Salutations lors de la Gaani 2026, Nikki", "ket_hero": "Danseur gèlèdè masqué, Kétou",
 }
 env.globals.update(frdate=frdate, POS=POS, href=href, maps_link=maps_link, photo=photo, credit=credit, rating=rating, address=address, VIDEOS=VIDEOS)
 

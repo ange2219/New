@@ -10,7 +10,7 @@ for ch, lst in V.items():
         except Exception as e:
             bad.append((ch, vid, str(e))); continue
         png = os.path.join(base, "qr", f"{vid}.png")
-        img = qrcode.make(url, box_size=10, border=2, error_correction=qrcode.constants.ERROR_CORRECT_M)
+        img = qrcode.make(url, box_size=10, border=4, error_correction=qrcode.constants.ERROR_CORRECT_M)
         img.save(png)
         dec, _, _ = cv2.QRCodeDetector().detectAndDecode(cv2.imread(png))
         ok = dec == url
