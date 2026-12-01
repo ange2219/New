@@ -80,7 +80,7 @@ def load_content():
 
 
 env = Environment(loader=BaseLoader(), autoescape=False, trim_blocks=True, lstrip_blocks=True)
-POS = {"cot_amazone": "center 30%", "cot_etoile": "center 25%", "cot_bioguera": "center 35%", "pn_hero": "center 40%", "pn_mosquee": "center 35%",
+POS = {"cot_amazone": "center 8%", "cot_etoile": "center 35%", "cot_bioguera": "center 25%", "oui_pythons": "center 35%", "pn_hero": "center 40%", "pn_mosquee": "center 35%",
        "pn_masques": "center 60%", "ket_hero": "center 30%", "intro_change": "center 30%", "abo_bas_relief": "center 40%", "gp_hero": "center 55%"}
 CAPTIONS = {
  "cover": "Lever du soleil à la Bouche du Roy, Grand-Popo", "cot_amazone_hero": "L'esplanade de l'Amazone au lever du soleil, Cotonou", "cot_amazone": "Le monument de l'Amazone, Cotonou",

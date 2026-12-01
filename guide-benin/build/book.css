@@ -1,0 +1,151 @@
+@font-face { font-family: "Playfair"; src: url(fonts/playfair-display-latin-400-normal.woff2); font-weight: 400; }
+@font-face { font-family: "Playfair"; src: url(fonts/playfair-display-latin-400-italic.woff2); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Playfair"; src: url(fonts/playfair-display-latin-700-normal.woff2); font-weight: 700; }
+@font-face { font-family: "Playfair"; src: url(fonts/playfair-display-latin-900-normal.woff2); font-weight: 900; }
+@font-face { font-family: "Playfair"; src: url(fonts/playfair-display-latin-ext-400-normal.woff2); font-weight: 400; unicode-range: U+0100-024F, U+1E00-1EFF; }
+@font-face { font-family: "Playfair"; src: url(fonts/playfair-display-latin-ext-700-normal.woff2); font-weight: 700; unicode-range: U+0100-024F, U+1E00-1EFF; }
+@font-face { font-family: "Inter"; src: url(fonts/inter-latin-300-normal.woff2); font-weight: 300; }
+@font-face { font-family: "Inter"; src: url(fonts/inter-latin-400-normal.woff2); font-weight: 400; }
+@font-face { font-family: "Inter"; src: url(fonts/inter-latin-500-normal.woff2); font-weight: 500; }
+@font-face { font-family: "Inter"; src: url(fonts/inter-latin-600-normal.woff2); font-weight: 600; }
+@font-face { font-family: "Inter"; src: url(fonts/inter-latin-700-normal.woff2); font-weight: 700; }
+
+/* Format livre vertical (2:3), pensé pour la lecture sur téléphone : une seule colonne, gros caractères. */
+@page {
+  size: 1000px 1500px; margin: 72px 64px 100px;
+  @bottom-left { content: "Bénin · Le guide immersif"; font: 500 19px "Inter"; letter-spacing: .12em; text-transform: uppercase; color: #8a7f72; }
+  @bottom-right { content: counter(page); font: 600 22px "Inter"; color: #b4472a; }
+}
+@page full { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+:root { --ink: #1d1a16; --soft: #5b534a; --cream: #f4ede1; --paper: #fbf8f2; --line: #e3d9c8; --terra: #b4472a; --ochre: #c99a3b; --green: #1f4d3a; --night: #13201b; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "Inter", sans-serif; font-size: 28px; line-height: 1.5; color: #2a251f; orphans: 2; widows: 2; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, .serif { font-family: "Playfair", Georgia, serif; color: var(--ink); }
+p { margin-bottom: 18px; }
+.kicker { font-size: 21px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--terra); }
+.muted { color: var(--soft); }
+img { display: block; }
+.credit { font-size: 16px; line-height: 1.3; color: #8a7f72; margin-top: 8px; }
+
+/* Pages pleine image (couverture, ouvertures de chapitre) */
+.full { page: full; height: 1497px; position: relative; overflow: hidden; break-after: page; background: var(--paper); }
+.cover { background: #000; color: #fff; }
+.cover img { width: 100%; height: 100%; object-fit: cover; }
+.cover .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.1) 38%, rgba(0,0,0,.15) 60%, rgba(0,0,0,.75) 100%); }
+.cover .top { position: absolute; top: 110px; left: 80px; right: 80px; }
+.cover .top .kicker { color: var(--ochre); font-size: 24px; }
+.cover h1 { color: #fff; font-size: 240px; font-weight: 900; line-height: .9; margin: 20px 0 24px; letter-spacing: -3px; }
+.cover .sub { font-family: "Playfair"; font-style: italic; font-size: 46px; line-height: 1.25; }
+.cover .bottom { position: absolute; bottom: 90px; left: 80px; right: 80px; font-size: 24px; letter-spacing: .12em; text-transform: uppercase; line-height: 1.8; }
+.cover .bottom .ed { color: var(--ochre); margin-top: 18px; font-size: 20px; }
+.cover .credit { position: absolute; right: 24px; bottom: 18px; color: rgba(255,255,255,.75); }
+
+.opener .ph { height: 900px; position: relative; overflow: hidden; }
+.opener .ph img { width: 100%; height: 100%; object-fit: cover; }
+.opener .ph .credit { position: absolute; left: 20px; bottom: 14px; color: rgba(255,255,255,.9); background: rgba(0,0,0,.35); padding: 3px 9px; border-radius: 4px; margin: 0; }
+.opener .txt { padding: 56px 72px 0; }
+.opener .num { font-family: "Playfair"; font-size: 24px; letter-spacing: .25em; text-transform: uppercase; color: var(--terra); }
+.opener h1 { font-size: 132px; line-height: .95; font-weight: 900; margin: 10px 0 12px; letter-spacing: -2px; }
+.opener .region { font-size: 21px; letter-spacing: .14em; text-transform: uppercase; color: var(--soft); margin-bottom: 30px; }
+.opener .lede { font-family: "Playfair"; font-style: italic; font-size: 33px; line-height: 1.4; color: var(--ink); }
+
+/* Sections courantes */
+.sect { break-before: auto; margin-top: 52px; }
+.sect.newpage { break-before: page; margin-top: 0; }
+.sect.cont { break-before: auto; margin-top: 40px; }
+h2 { font-size: 58px; line-height: 1.05; font-weight: 700; margin-bottom: 10px; }
+.sect-head { border-bottom: 3px solid var(--ink); padding-bottom: 16px; margin-bottom: 34px; break-after: avoid; break-inside: avoid; }
+.sect-head .kicker { display: block; margin-bottom: 10px; }
+.lede { font-family: "Playfair"; font-style: italic; font-size: 33px; line-height: 1.42; color: var(--ink); margin-bottom: 26px; }
+
+/* Fiche lieu */
+.card { margin-bottom: 40px; }
+.card .top { break-inside: avoid; }
+.card .ph { height: 280px; overflow: hidden; border-radius: 6px; background: var(--line); }
+.card .ph img { width: 100%; height: 100%; object-fit: cover; }
+.nophoto { width: 100%; height: 100%; background: repeating-linear-gradient(135deg, #efe4d1 0 18px, #e8dbc4 18px 36px); display: flex; align-items: flex-end; padding: 26px; }
+.nophoto span { font-family: "Playfair"; font-style: italic; font-size: 44px; color: rgba(29,26,22,.5); }
+.card .tag { margin-top: 12px; }
+.card h3 { font-size: 44px; line-height: 1.1; margin: 6px 0 10px; }
+.card p { margin-bottom: 14px; }
+.info { font-size: 24px; line-height: 1.5; color: var(--soft); border-left: 4px solid var(--ochre); padding-left: 18px; margin: 6px 0 16px; }
+.links { font-size: 25px; font-weight: 600; }
+.links a { color: var(--green); border-bottom: 2px solid currentColor; margin-right: 30px; }
+.links a.terra { color: var(--terra); }
+.flag { display: inline-block; font-size: 18px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; background: #fde3d6; color: var(--terra); margin-left: 12px; vertical-align: 4px; }
+
+/* Encadrés */
+.box { background: var(--cream); border-radius: 6px; padding: 24px 28px; margin: 14px 0 24px; font-size: 26px; line-height: 1.5; break-inside: avoid; }
+.box h4 { font-family: "Inter"; font-size: 21px; letter-spacing: .16em; text-transform: uppercase; color: var(--terra); margin-bottom: 14px; }
+.box.dark { background: var(--night); color: #f3ede2; }
+.box.dark h4 { color: var(--ochre); }
+.box .row { padding: 7px 0; border-top: 1px solid rgba(0,0,0,.08); }
+.box .row:first-of-type { border-top: 0; padding-top: 0; }
+.box .row b { display: block; font-size: 24px; color: var(--ink); }
+.box.dark .row b { color: #fff; }
+.warn { background: #fff1e6; border-left: 6px solid var(--terra); padding: 20px 24px; font-size: 25px; line-height: 1.5; margin: 24px 0; break-inside: avoid; }
+.warn b { color: var(--terra); }
+.facts { border-top: 3px solid var(--ink); padding-top: 22px; margin-top: 12px; break-inside: avoid; }
+.facts div { padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 26px; }
+.facts b { display: block; font-size: 20px; letter-spacing: .14em; text-transform: uppercase; color: var(--terra); }
+
+/* Photo dans une section */
+.fig { break-inside: avoid; margin-bottom: 34px; }
+.fig .ph { height: 420px; overflow: hidden; border-radius: 6px; }
+.fig .ph img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Listes : dormir, manger, sortir */
+.group { margin-bottom: 30px; }
+.group h3 { font-size: 46px; margin-bottom: 6px; break-after: avoid; }
+.group .intro { font-size: 25px; color: var(--soft); margin-bottom: 12px; break-after: avoid; }
+.entry { border-top: 1px solid var(--line); padding: 16px 0 14px; break-inside: avoid; }
+.entry .n { font-family: "Playfair"; font-size: 34px; font-weight: 700; line-height: 1.2; color: var(--ink); }
+.entry .t { font-size: 20px; letter-spacing: .14em; text-transform: uppercase; color: var(--terra); font-weight: 600; margin-top: 4px; }
+.entry p { margin: 6px 0 6px; }
+.entry .meta { font-size: 23px; color: var(--soft); line-height: 1.5; }
+.entry .meta a { color: var(--green); font-weight: 600; border-bottom: 2px solid currentColor; }
+.stars { color: #a87a1f; font-weight: 700; }
+
+/* Carte et légende */
+.map { border-radius: 6px; overflow: hidden; border: 1px solid var(--line); break-inside: avoid; }
+.map img { width: 100%; }
+.osm { font-size: 16px; color: #8a7f72; margin: 6px 0 22px; }
+.legend { list-style: none; margin-bottom: 30px; }
+.legend li { font-size: 27px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.legend li span { display: inline-block; width: 40px; height: 40px; border-radius: 50%; background: var(--terra); color: #fff; font-size: 21px; font-weight: 700; text-align: center; line-height: 40px; margin-right: 16px; }
+.legend li a { color: var(--green); }
+
+/* Vidéos (QR codes) */
+.videos h4 { font-size: 21px; letter-spacing: .16em; text-transform: uppercase; color: var(--terra); margin: 10px 0 16px; font-family: "Inter"; break-after: avoid; }
+.qr { display: flex; align-items: center; gap: 24px; padding: 12px 0; border-top: 1px solid var(--line); break-inside: avoid; }
+.qr img { width: 140px; height: 140px; flex: none; border: 1px solid var(--line); }
+.qr .q b { display: block; font-family: "Playfair"; font-size: 30px; line-height: 1.2; color: var(--ink); }
+.qr .q span { font-size: 24px; color: var(--soft); }
+.qr .q em { display: block; font-style: normal; font-size: 22px; color: var(--green); font-weight: 600; margin-top: 4px; }
+.verif { font-size: 22px; font-style: italic; color: var(--soft); margin-top: 16px; }
+
+/* Sommaire */
+.toc a { display: flex; justify-content: space-between; align-items: baseline; padding: 22px 0; border-bottom: 1px dotted #b9ad99; font-size: 34px; }
+.toc a b { font-family: "Playfair"; color: var(--terra); margin-right: 18px; }
+.toc a .pg { color: var(--terra); font-weight: 600; }
+
+/* Calendrier, circuits, crédits */
+.month { break-inside: avoid; padding: 22px 0; border-top: 1px solid var(--line); }
+.month h4 { font-family: "Playfair"; font-size: 40px; color: var(--terra); margin-bottom: 8px; }
+.month p { margin-bottom: 8px; }
+.month small { font-size: 24px; color: var(--soft); }
+.circuit ol { margin-left: 40px; }
+.circuit li { margin-bottom: 16px; }
+.credits div { font-size: 20px; line-height: 1.4; margin-bottom: 10px; break-inside: avoid; }
+.credits a { color: var(--green); }
+.benin-map { display: block; margin: 0 auto 30px; width: 620px; }
+
+.legend { list-style: none; margin-bottom: 22px; font-size: 25px; line-height: 1.9; }
+.legend li { display: inline; font-size: 25px; padding: 0; border: 0; margin-right: 18px; white-space: nowrap; }
+.legend li span { width: 34px; height: 34px; line-height: 34px; font-size: 18px; margin-right: 8px; }
+.opener .txt { padding: 48px 64px 0; }
+.opener h1 { font-size: 120px; }
+.opener .lede { font-size: 34px; }

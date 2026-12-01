@@ -4,7 +4,7 @@ const { chromium } = require('playwright'); const path = require('path'); const 
   const out = process.argv[2]; fs.mkdirSync(out, { recursive: true });
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 2 });
-  await p.goto('file://' + path.join(__dirname, 'guide.html'), { waitUntil: 'networkidle' });
+  await p.goto('file://' + path.join(__dirname, process.argv[3] || 'guide.html'), { waitUntil: 'networkidle' });
   const qrs = await p.$$('a.qr');
   for (let i = 0; i < qrs.length; i++) {
     const href = await qrs[i].getAttribute('href');

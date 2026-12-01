@@ -38,19 +38,11 @@ Toutes les vérifications ci-dessous ont été faites le **1er décembre 2026**.
 | Cotonou | Place de l'Étoile Rouge Cotonou | Etoile rouge |  |  | [Fiche exacte](https://www.google.com/maps?cid=8342964480434057708) |
 | Cotonou | Plage de Fidjrossè Cotonou | Plage de Fidjrossè | 89X8+8J, Cotonou, Bénin | 5,0 (3) | [Fiche exacte](https://www.google.com/maps?cid=9669214327404875091) |
 | Cotonou | Sofitel Cotonou Marina Hotel & Spa | Sofitel Cotonou Marina Hotel & Spa | 1820 Boulevard de la Marina, Cotonou, Bénin | 4,7 (985) | [Fiche exacte](https://www.google.com/maps?cid=16720133537987696622) |
-| Dassa-Zoumè | Centre culturel et Touristique OKUTA Dassa | Centre culturel et Touristique OKUTA | Dassa, Bénin | 4,8 (12) | [Fiche exacte](https://www.google.com/maps?cid=5190998331066978566) |
-| Dassa-Zoumè | Grotte Notre-Dame d'Arigbo Dassa-Zoumè | Église Catholique Grotte Notre-Dame d'Arigbo | Q5GP+4JC, Dassa, Bénin | 4,6 (54) | [Fiche exacte](https://www.google.com/maps?cid=13964512324506847434) |
 | Grand-Popo | Awalé Plage Grand-Popo | AWALE PLAGE | Ewe Condji, Grand Popo, Bénin | 3,9 (601) | [Fiche exacte](https://www.google.com/maps?cid=1666100778618109253) |
 | Grand-Popo | Bouche du Roy Grand-Popo | La Bouche du Roi | Bénin | 4,7 (23) | [Fiche exacte](https://www.google.com/maps?cid=10225508158382372424) |
 | Grand-Popo | Lion Bar Grand-Popo | Lion Bar | 7RF5+WPX, Grand Popo, Bénin | 4,5 (111) | [Fiche exacte](https://www.google.com/maps?cid=7783849281956415603) |
 | Grand-Popo | Millenium Popo Beach Hotel Grand-Popo | Millenium Popo Beach Hotel | Grand Popo, Bénin | 4,0 (591) | [Fiche exacte](https://www.google.com/maps?cid=2318494941465088664) |
 | Grand-Popo | Nyumba Lodges Grand-Popo | Nyumba Lodge Grand-Popo | 7Q9Q+W45, Grand Popo, Bénin | 4,6 (38) | [Fiche exacte](https://www.google.com/maps?cid=10724088582140857459) |
-| Natitingou | Boukoumbé | Boukombé |  |  | [Fiche exacte](https://www.google.com/maps?cid=4734022720532934842) |
-| Natitingou | Chutes de Kota | Chute De Kota | 6C6W+7C, Koussanzamou, Bénin | 4,4 (14) | [Fiche exacte](https://www.google.com/maps?cid=13067711119247051824) |
-| Natitingou | Hôtel Tata Somba Natitingou | Hôtel Tata Somba | 895F+JCR, Natitinqou, Bénin | 3,8 (218) | [Fiche exacte](https://www.google.com/maps?cid=6630423557643770346) |
-| Natitingou | Koussoukoingou | Kossoucoingou |  |  | [Fiche exacte](https://www.google.com/maps?cid=16637227443368754084) |
-| Natitingou | Musée régional de Natitingou | Musée Régional de Natitingou | 896J+74C, Natitinqou, Bénin | 4,1 (7) | [Fiche exacte](https://www.google.com/maps?cid=15992587231400375472) |
-| Natitingou | Tanéka Koko Copargo | Tanéka-Koko | VF5W+JJ9, Copargo, Bénin | 4,3 (9) | [Fiche exacte](https://www.google.com/maps?cid=12291432065492461011) |
 | Ouidah | Alozo Terrasse Ouidah | Alôzô | 936P+936, Ouidah, Bénin | 4,7 (32) | [Fiche exacte](https://www.google.com/maps?cid=17231063472021178168) |
 | Ouidah | Basilique de l'Immaculée Conception Ouidah | Basilique Immaculée Conception | Ouidah 62, Ouidah, Bénin | 4,3 (112) | [Fiche exacte](https://www.google.com/maps?cid=17213606942850381150) |
 | Ouidah | Casa Del Papa Resort Ouidah | La Casa Del Papa | 827P+JJ3, Ouidah Plage, Ouidah, Bénin | 4,2 (1 557) | [Fiche exacte](https://www.google.com/maps?cid=12896756194400884994) |
@@ -73,9 +65,6 @@ Toutes les vérifications ci-dessous ont été faites le **1er décembre 2026**.
 | Porto-Novo | Musée da Silva Porto-Novo | Musée da Silva | Porto-Novo, Bénin | 3,9 (268) | [Fiche exacte](https://www.google.com/maps?cid=3203538581485815121) |
 | Porto-Novo | Musée ethnographique Alexandre Sènou Adandé Porto-Novo | Alexandre Sènou Adandé Ethnographic Museum | FJF8+7XC, RNIE1, Porto-Novo, Bénin | 4,8 (5) | [Fiche exacte](https://www.google.com/maps?cid=15605564690920712592) |
 | Porto-Novo | RIVIÈRE NOIRE BÉNIN ADJARRA | RIVIÈRE NOIRE BÉNIN 🇧🇯 ADJARRA 📍 |  | 4,4 (68) | [Fiche exacte](https://www.google.com/maps?cid=2981122893347405087) |
-| Possotomè | Chez Théo Possotomè | Hotel Chez Théo | GXMC+38H Hotel Restaurant Chez Theo (Possotomé, Ouedeme, Bénin | 3,9 (382) | [Fiche exacte](https://www.google.com/maps?cid=16184906720093436662) |
-| Possotomè | Village Ahémé Possotomè | Hôtel Village Ahémé | Possotome, Bénin | 3,7 (201) | [Fiche exacte](https://www.google.com/maps?cid=2434167318907198463) |
-| Possotomè | Village d'Hélène lac Toho | Le Village d'Hélène - Natura Resort | Rives du lac Toho, Ouidah, Bénin | 4,7 (36) | [Fiche exacte](https://www.google.com/maps?cid=1292094597401292198) |
 
 ## 2. Vidéos YouTube (QR codes)
 
@@ -110,21 +99,8 @@ Chaque vidéo a été vérifiée via l'API oEmbed de YouTube (existence, titre, 
 | La fête de la Nonvitcha | Célébration Nonvitcha, Grand Popo, Benin (français) | Wademba Travel | 2025-05-20 | https://www.youtube.com/watch?v=AWYri5zzYtE |
 | Grand-Popo, paradis côtier | Bénin à la Carte explore Grand Popo: Un paradis côtier du 229! | BENIN à la Carte | non relevée | https://www.youtube.com/watch?v=Envw00yXWXk |
 | Les derniers bâtisseurs de pirogues | Grand Popo : à la rencontre des derniers bâtisseurs de pirogues du Bénin | Sans Filtre | non relevée | https://www.youtube.com/watch?v=dJ6vJgB27JQ |
-| Les merveilles du lac Ahémé | Les Merveilles du Lac Ahémé : Aventures et Découvertes au Bénin / Lake Ahémé: Benin's Hidden Gem ! | Sweet Benin | non relevée | https://www.youtube.com/watch?v=57e1agCnx1g |
-| Le Village d'Hélène, lac Toho | Le Village d’Hélène : Une Évasion au Bord du Lac Toho | Sweet Benin | non relevée | https://www.youtube.com/watch?v=d1DCzh4Zt0k |
-| Les sources thermales de Possotomè | Mono-Bopa-Sources thermales de Possotomé et  la rive ouest du Lac Ahémé. | MONDE TV Benin | non relevée | https://www.youtube.com/watch?v=UH9NxEU4Po4 |
-| Randonnée dans les 41 collines | À Dassa-Zoumè : Randonnée et découvertes au cœur des 41 collines ⛰️⛪️🇧🇯 | BENIN à la Carte | non relevée | https://www.youtube.com/watch?v=lNAro-R_HAY |
-| Le Centre Okuta | Le Centre Okuta : une caverne d’art, de culture et de loisirs à Dassa-Zoumè 🎨🗿🇧🇯❤️ | BENIN à la Carte | non relevée | https://www.youtube.com/watch?v=IEKz_V4Vpx8 |
-| Le pèlerinage national (2025) | PÈLERINAGE NATIONAL DE DASSA-ZOUME 2025 : MESSE D'OUVERTURE EN DIRECT DE LA GROTTE MARIALE. | Lumen Christi TV Bénin | non relevée | https://www.youtube.com/watch?v=BXC9Uul57eo |
-| Fête de l'igname 2026 | Fête de l'igname 2026 à Savalou : une célébration placée sous le signe de la tradition  | Moka Prod | non relevée | https://www.youtube.com/watch?v=N3Bg9DUxwfA |
-| Tradition et culture de l'igname | Fête de l'igname : tradition et culture | Bénin TV | 14 août 2026 | BENIN TV | non relevée | https://www.youtube.com/watch?v=lRaDz6hs5Sg |
-| L'Hôtel Tata Somba | Hôtel Tata Somba : Luxe et Sérénité au Cœur de Natitingou | Sweet Benin | non relevée | https://www.youtube.com/watch?v=l0j8MtJV6Iw |
-| Chutes et Tata Somba | Travel Benin Republic: Exploring the waterfall and Tata Sombas in Natitingou #ZeeGoes | ZeeGoes | non relevée | https://www.youtube.com/watch?v=-R2AyqJJTpU |
-| Les chutes de Kota | LES CHUTES DE LA KOTA & NATITINGOU BENIN | TRAVEL YOURSELF AU TOUR DU MONDE | non relevée | https://www.youtube.com/watch?v=vcyFBNmpGUk |
 | La Gaani 2025 dans la nouvelle arène | GAANI 2025 À NIKKI : UNE FÊTE SPÉCIALE ET INÉDITE DANS LA NOUVELLE ARÈNE IMPÉRIALE | MPvision TV | non relevée | https://www.youtube.com/watch?v=elhkG0RJjCc |
 | Echoes of Gaani, film | Echoes Of Gaani | Cinematic Travel Film (NIKKI, BENIN REPUBLIC) | KENT FRAMES | non relevée | https://www.youtube.com/watch?v=5-24egLhB1E |
-| Cap sur Kétou, cité yoruba | Scènes du Bénin : cap sur Kétou, grande cité yoruba du Sud-Est du Bénin | BENIN TV | non relevée | https://www.youtube.com/watch?v=a9oYN30EJc8 |
-| Le Guèlèdè à Kétou | Bénin Insolite : le Guèlèdè à Kétou avec Fatchola Lalèyè | Bénin TV | 17 août 2026 | BENIN TV | non relevée | https://www.youtube.com/watch?v=pnREXoxbWCQ |
 
 ## 3. Photographies (Wikimedia Commons)
 
@@ -163,16 +139,7 @@ Licences acceptées : CC0, domaine public, CC BY, CC BY-SA (usage commercial aut
 | gan_hero | The village of Ganvié on Lake Nokoué.jpg | Dr. Ondřej Havelka (cestovatel) | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:The_village_of_Ganvi%C3%A9_on_Lake_Nokou%C3%A9.jpg |
 | gp_hero | Grand popo plage, Bénin 01.jpg | Romario COFFI | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Grand_popo_plage,_B%C3%A9nin_01.jpg |
 | gp_bouche | Barque motorisée à la bouche du Roy sur le fleuve Mono.jpg | Minyimin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Barque_motoris%C3%A9e_%C3%A0_la_bouche_du_Roy_sur_le_fleuve_Mono.jpg |
-| pos_hero | Lac aheme à Guezin.jpg | Rachad sanoussi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Lac_aheme_%C3%A0_Guezin.jpg |
-| das_hero | Viewpoint of Dassa-Zoumé from the Coline des Princes (April 2025).jpg | Ch1pabeck | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Viewpoint_of_Dassa-Zoum%C3%A9_from_the_Coline_des_Princes_(April_2025).jpg |
-| sav_hero | A Vodún (Voodoo) site called Dancoli (Dankoli) in city of Savalou, Benin (2025).jpg | Ch1pabeck | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:A_Vod%C3%BAn_(Voodoo)_site_called_Dancoli_(Dankoli)_in_city_of_Savalou,_Benin_(2025).jpg |
-| nat_hero | Benin Tata Somba.JPG | Martin Wegmann Baliola | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Benin_Tata_Somba.JPG |
-| nat_tata | Des tata somba Natitingou.jpg | Rachad sanoussi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Des_tata_somba_Natitingou.jpg |
-| nat_koussou | Vue Panoramique de Koussou Boukombé 1.jpg | Christleo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Vue_Panoramique_de_Koussou_Boukomb%C3%A9_1.jpg |
-| nat_kota | Au cœur des chutes de KOTA de Natitingou 01.jpg | Vitoyaovimariusmavy | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Au_c%C5%93ur_des_chutes_de_KOTA_de_Natitingou_01.jpg |
-| nat_musee | Vue de face du Musée KABA de Natitingou 01.jpg | Barke11 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Vue_de_face_du_Mus%C3%A9e_KABA_de_Natitingou_01.jpg |
 | nik_hero | Salutations de fidèles lors de la Gaani 2026 à Nikki 02.jpg | MIA20102 | CC0 | https://commons.wikimedia.org/wiki/File:Salutations_de_fid%C3%A8les_lors_de_la_Gaani_2026_%C3%A0_Nikki_02.jpg |
-| ket_hero | Gèlèdé masked dancer, Kétou, Benin.jpg | Jonathanbwilson1 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:G%C3%A8l%C3%A8d%C3%A9_masked_dancer,_K%C3%A9tou,_Benin.jpg |
 | circuit_fetes | Manifestation du vodoun Atchinan à la forêt Sacrée de Kpassè 26.jpg | Maelan123 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Manifestation_du_vodoun_Atchinan_%C3%A0_la_for%C3%AAt_Sacr%C3%A9e_de_Kpass%C3%A8_26.jpg |
 
 ## 4. Faits clés et leurs sources
@@ -185,8 +152,6 @@ Licences acceptées : CC0, domaine public, CC BY, CC BY-SA (usage commercial aut
 | Festival des Masques 2026 : 25 et 26 juillet | gouv.bj |
 | Gaani 2026 : 25-27 août ; arène de 3 500 places | Bénin Web TV ; La Nouvelle Tribune ; Africanews |
 | Nonvitcha 2026 : 105e édition, 24 mai | La Nouvelle Tribune |
-| Pèlerinage de Dassa : 71e édition, 22-24 août 2025 | Vatican News |
-| Fête de l'igname de Savalou : origine 1952, volet rituel 2006 | La Nouvelle Tribune ; Afrik.com |
 | Sofitel Cotonou Marina : ouvert le 01/09/2024, 198 chambres | Tourmag ; Hospitality Net ; Accor |
 | Dhawa Ouidah : 132 chambres, ouverture annoncée au printemps 2027 | dhawa.com ; gouv.bj |
 | Club Med Avlékété : ouverture annoncée en 2028 | Tourmag |
@@ -200,6 +165,7 @@ Licences acceptées : CC0, domaine public, CC BY, CC BY-SA (usage commercial aut
 
 ## 5. Points non vérifiables ou volontairement écartés
 
+- **Villes retirées à la demande de l'éditeur** (format livre) : Possotomè, Dassa-Zoumè, Savalou, Natitingou, Kétou. Leur contenu est archivé dans build/archive_villes_retirees/.
 - **Établissements définitivement fermés** (Google Maps) : Auberge de Grand-Popo, Hôtel Beaurivage (Porto-Novo), El Dorado Beach Club (Cotonou, la plage protégée reste citée), Fondation Zinsou de Cotonou (ancien espace).
 - **Établissements introuvables sur Google Maps**, retirés : L'Orangerie, Chez Maman Piment, Maquis Le Cocotier, Le Loft, Le Karé Électrique, Kaya.
 - **Site officiel de WeLovEya** (weloveya.sesur.bj) : certificat de sécurité invalide le 01/12/2026, lien non imprimé.

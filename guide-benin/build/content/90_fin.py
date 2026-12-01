@@ -1,77 +1,56 @@
 PAGES = [
 dict(type="html", title="Circuit 1 · Le Sud essentiel", chapter="Circuits", html="""
-<div class="cols2" style="grid-template-columns: 620px 1fr; gap:48px">
- <div class="mapbox" style="height:690px"><img src="maps/circuit_sud.png" alt=""><span class="osm">© contributeurs OpenStreetMap</span></div>
- <div>
-  <div class="kicker">5 jours · 350 km environ · idéal pour un premier voyage</div>
-  <h3 style="font-size:34px;margin:6px 0 14px" class="serif">Lagunes, mémoire et océan</h3>
-  <div class="circuit"><ol>
-   <li><b>Jour 1 · Cotonou.</b> Place de l'Amazone au lever du soleil, Étoile Rouge, cathédrale, Dantokpa. Dîner à Haie Vive.</li>
-   <li><b>Jour 2 · Ganvié et Porto-Novo.</b> Pirogue à Ganvié le matin depuis Abomey-Calavi ; l'après-midi, musée Honmè et Grande Mosquée à Porto-Novo. Option : Rivière Noire à Adjarra.</li>
-   <li><b>Jour 3 · Ouidah.</b> Temple des Pythons, forêt de Kpassè, Fondation Zinsou, puis la Route de l'Esclave à pied jusqu'à la Porte du Non-Retour au coucher du soleil.</li>
-   <li><b>Jour 4 · Grand-Popo.</b> Excursion en pirogue à la Bouche du Roy, après-midi au bord de l'océan.</li>
-   <li><b>Jour 5 · Possotomè.</b> Lac Ahémé en pirogue, source thermale, retour à Cotonou (≈ 1 h 30).</li>
-  </ol></div>
-  <div class="box"><h4>Le bon moment</h4>Début janvier pour vivre les Vodun Days à Ouidah (du 2 au 9 janvier 2027), ou fin décembre pour WeLovEya à Cotonou. Réservez tôt.</div>
- </div>
-</div>"""),
+<span id="circuits"></span>
+<div class="map"><img src="maps/circuit_sud.png" alt=""></div><div class="osm">Tracé indicatif · carte © contributeurs OpenStreetMap</div>
+<div class="kicker">5 jours · environ 350 km · idéal pour un premier voyage</div>
+<h3 style="font-size:50px;margin:8px 0 18px">Lagunes, mémoire et océan</h3>
+<div class="circuit"><ol>
+ <li><b>Jour 1 · Cotonou.</b> Place de l'Amazone au lever du soleil, Étoile Rouge, cathédrale, Dantokpa. Dîner à Haie Vive.</li>
+ <li><b>Jour 2 · Ganvié et Porto-Novo.</b> Pirogue à Ganvié le matin depuis Abomey-Calavi ; l'après-midi, musée Honmè et Grande Mosquée à Porto-Novo. En option : la Rivière Noire à Adjarra.</li>
+ <li><b>Jour 3 · Ouidah.</b> Temple des Pythons, forêt de Kpassè, Fondation Zinsou, puis la Route de l'Esclave à pied jusqu'à la Porte du Non-Retour au coucher du soleil.</li>
+ <li><b>Jour 4 · Grand-Popo.</b> Excursion en pirogue à la Bouche du Roy, après-midi au bord de l'océan.</li>
+ <li><b>Jour 5 · Retour à Cotonou</b> par la route côtière (≈ 1 h 30), avec une halte à Ouidah si besoin.</li>
+</ol></div>
+<div class="box"><h4>Le bon moment</h4>Début janvier pour vivre les Vodun Days à Ouidah (du 2 au 9 janvier 2027), ou fin décembre pour WeLovEya à Cotonou. Réservez tôt.</div>
+"""),
 
-dict(type="html", title="Circuits 2 et 3 · Royaumes, collines et pays somba", chapter="Circuits", html="""
-<div class="cols2">
- <div class="circuit" style="height:100%">
-  <div class="kicker">Circuit 2 · 4 jours depuis Cotonou</div><h3>Royaumes et collines</h3>
-  <ol>
-   <li><b>Jour 1 · Abomey.</b> Route vers le nord (≈ 2 h 30). Palais royaux et musée historique avec un guide officiel.</li>
-   <li><b>Jour 2 · Abomey et Bohicon.</b> Palais isolés (Kpengla, Akaba, Agadja), village souterrain d'Agongointo. Nuit à Abomey ou Bohicon.</li>
-   <li><b>Jour 3 · Dassa-Zoumè.</b> Montée de la colline des Princes tôt le matin, grotte d'Arigbo, Centre Okuta.</li>
-   <li><b>Jour 4 · Savalou, retour.</b> Palais des Gbaguidi, puis retour à Cotonou (≈ 4 heures).</li>
-  </ol>
-  <div class="box" style="background:#fff"><h4>Variante d'août</h4>Calez le jour 4 sur le 15 août pour la fête de l'igname à Savalou.</div>
- </div>
- <div class="circuit" style="height:100%">
-  <div class="kicker">Circuit 3 · 5 à 6 jours · sous réserve des conseils de sécurité</div><h3>Le pays somba</h3>
-  <ol>
-   <li><b>Jour 1 · Cotonou – Dassa-Zoumè.</b> Étape dans les collines.</li>
-   <li><b>Jour 2 · Dassa – Djougou – Natitingou.</b> Détour par les villages Taneka, près de Djougou.</li>
-   <li><b>Jour 3 · Natitingou.</b> Musée régional, chutes de Kota.</li>
-   <li><b>Jour 4 · Koussoukoingou et Boukoumbé.</b> Tata somba avec un guide ; nuit en tata si l'accueil est ouvert.</li>
-   <li><b>Jours 5-6 · Retour</b> vers le Sud en deux étapes, sans rouler de nuit.</li>
-  </ol>
-  <div class="box dark"><h4>Avant de partir</h4>Natitingou et Boukoumbé sont classés « déconseillés sauf raison impérative » par la France (21/04/2026). Vérifiez les conseils de votre pays la veille du départ, voyagez avec un guide local reconnu et informez vos proches de vos déplacements.</div>
- </div>
-</div>"""),
+dict(type="html", title="Circuit 2 · Sur la route des rois", chapter="Circuits", html="""
+<div class="kicker">2 à 3 jours depuis Cotonou</div>
+<h3 style="font-size:50px;margin:8px 0 18px">Abomey et le royaume du Danxomè</h3>
+<div class="circuit"><ol>
+ <li><b>Jour 1 · Abomey.</b> Route vers le nord (≈ 2 h 30). Palais royaux et musée historique avec un guide officiel, puis la place Goho et la statue de Béhanzin.</li>
+ <li><b>Jour 2 · Abomey et Bohicon.</b> Palais isolés (Kpengla, Akaba, Agadja), village souterrain d'Agongointo. Nuit à Abomey ou à Bohicon.</li>
+ <li><b>Jour 3 · Retour</b> vers Cotonou, sans rouler de nuit.</li>
+</ol></div>
+<div class="box"><h4>À combiner</h4>Avec le circuit 1 pour un premier voyage de huit jours : la côte, puis le plateau d'Abomey.</div>
+"""),
 
-dict(type="feature", chapter="Circuits", title="Circuit 4 · L'été des fêtes", photo="circuit_fetes", rev=True,
-     kicker="Fin juillet – fin août · 10 à 14 jours",
-     h="Masques, igname, prières et cavaliers",
-     lede="Un circuit qui ne figure dans aucun guide : enchaîner, en quatre semaines, les plus grandes fêtes traditionnelles du pays.",
+dict(type="feature", chapter="Circuits", title="Circuit 3 · Les grandes fêtes", photo="circuit_fetes",
+     kicker="Un voyage calé sur le calendrier",
+     h="Vivre le Bénin en fête",
+     lede="Quatre moments forts dans l'année, chacun présenté en détail dans le chapitre de sa ville.",
      paras=[
-       "Fin juillet, ouvrez la saison à Porto-Novo avec le Festival des Masques. Mi-août, montez vers le Centre : la fête de l'igname de Savalou autour du 15 août, puis le pèlerinage marial de Dassa-Zoumè, à 30 km, le week-end suivant. Pour finir, la Gaani de Nikki, dont la date suit le calendrier musulman : en 2027, elle devrait tomber vers la mi-août, à vérifier dès l'annonce officielle.",
-       "Entre deux fêtes, Abomey et ses palais se trouvent sur la route. Août correspond à la petite saison sèche sur la côte : les routes du Sud sont praticables, et le Nord reste vert.",
+       "En janvier, les Vodun Days transforment Ouidah en capitale mondiale du vodun (du 2 au 9 janvier 2027). À la Pentecôte, Grand-Popo célèbre la Nonvitcha. Fin juillet, le Festival des Masques fait défiler Gèlèdè, Egungun et Zangbeto dans les rues de Porto-Novo.",
+       "En août, cap au nord pour la Gaani de Nikki, dont la date suit le calendrier musulman : en 2027, elle devrait tomber vers la mi-août, à vérifier dès l'annonce officielle. Et pour finir l'année, l'afrobeat de WeLovEya sur la Place de l'Amazone, fin décembre.",
      ],
-     boxes=[dict(h="À vérifier avant de réserver", rows=[("Festival des Masques", "Dates 2027 non annoncées (2026 : 25-26 juillet)"), ("Fête de l'igname", "Autour du 15 août"), ("Pèlerinage de Dassa", "Fin août (2025 : 22-24 août)"), ("Gaani", "Date selon le calendrier musulman ; Nikki en zone orange pour la France")])]),
+     boxes=[dict(h="À vérifier avant de réserver", rows=[("Vodun Days", "Du 2 au 9 janvier 2027 (confirmé)"), ("Festival des Masques", "Dates 2027 non annoncées (2026 : 25 et 26 juillet)"), ("Gaani", "Date selon le calendrier musulman ; Nikki est en zone orange pour la France"), ("WeLovEya", "26 et 27 décembre 2026 (confirmé)")])]),
 
 dict(type="html", title="Infos utiles", chapter="Pour finir", html="""
-<div class="cols3">
- <div class="prose">
-  <h3>Sites officiels</h3>
-  <p><b>E-visa</b> : <a class="btn" href="https://evisa.bj/">evisa.bj ↗</a></p>
-  <p><b>Gouvernement du Bénin</b>, actualités culturelles et touristiques : <a class="btn" href="https://www.gouv.bj/">gouv.bj ↗</a></p>
-  <p><b>Bénin Tourisme</b> : <a class="btn" href="https://benin.bj/">benin.bj ↗</a></p>
-  <p><b>Conseils aux voyageurs</b> : <a class="btn" href="https://www.diplomatie.gouv.fr/fr/information-par-pays/benin/conseils-aux-voyageurs-securite">France ↗</a> · <a class="btn" href="https://diplomatie.belgium.be/fr/pays/benin/voyager-au-benin-conseils-aux-voyageurs/securite-generale-au-benin">Belgique ↗</a> · <a class="btn" href="https://voyage.gc.ca/destinations/benin">Canada ↗</a></p>
- </div>
- <div class="prose">
-  <h3>Pour aller plus loin</h3>
-  <p>Des créateurs béninois qui font découvrir leur pays : <b>BENIN à la Carte</b>, <b>Sweet Benin</b>, <b>Mêlossou et le Bénin révélé</b>, <b>Benin Drone Lab</b> sur YouTube ; <b>Bénin Bouge</b>, <b>@laguide229</b>, <b>@explore.benin</b> et <b>@decouvre.bj</b> sur TikTok.</p>
-  <p>Les reportages de <b>Bénin TV</b> (série « Scènes du Bénin ») couvrent chaque grande fête traditionnelle.</p>
- </div>
- <div class="prose">
-  <h3>Le mot de la fin</h3>
-  <div class="lede">On arrive au Bénin pour la Porte du Non-Retour. On y revient pour tout le reste.</div>
-  <p>Ce guide a été conçu comme une invitation : à prendre le temps, à quitter Cotonou, à suivre une procession, à monter une colline à l'aube. Les informations pratiques changent vite dans un pays en plein chantier : vérifiez toujours les horaires et les dates avant de vous déplacer.</p>
-  <p class="muted" style="font-size:12px">Informations vérifiées le 1er décembre 2026. Adresses et notes issues des fiches Google Maps à cette date.</p>
- </div>
-</div>"""),
+<span id="fin"></span>
+<h3 style="font-size:46px;margin-bottom:14px">Sites officiels</h3>
+<div class="box">
+<div class="row"><b>E-visa</b><a href="https://evisa.bj/" style="color:#1f4d3a">evisa.bj ↗</a></div>
+<div class="row"><b>Gouvernement du Bénin</b><a href="https://www.gouv.bj/" style="color:#1f4d3a">gouv.bj ↗</a></div>
+<div class="row"><b>Bénin Tourisme</b><a href="https://benin.bj/" style="color:#1f4d3a">benin.bj ↗</a></div>
+<div class="row"><b>Conseils aux voyageurs</b><a href="https://www.diplomatie.gouv.fr/fr/information-par-pays/benin/conseils-aux-voyageurs-securite" style="color:#1f4d3a">France ↗</a> · <a href="https://diplomatie.belgium.be/fr/pays/benin/voyager-au-benin-conseils-aux-voyageurs/securite-generale-au-benin" style="color:#1f4d3a">Belgique ↗</a> · <a href="https://voyage.gc.ca/destinations/benin" style="color:#1f4d3a">Canada ↗</a></div>
+</div>
+<h3 style="font-size:46px;margin:30px 0 14px">Pour aller plus loin</h3>
+<p>Des créateurs béninois qui font découvrir leur pays : <b>BENIN à la Carte</b>, <b>Sweet Benin</b>, <b>Mêlossou et le Bénin révélé</b> et <b>Benin Drone Lab</b> sur YouTube ; <b>Bénin Bouge</b>, <b>@laguide229</b>, <b>@explore.benin</b> et <b>@decouvre.bj</b> sur TikTok. Les reportages de <b>Bénin TV</b> couvrent chaque grande fête traditionnelle.</p>
+<h3 style="font-size:46px;margin:30px 0 14px">Le mot de la fin</h3>
+<div class="lede">On arrive au Bénin pour la Porte du Non-Retour. On y revient pour tout le reste.</div>
+<p>Ce guide a été conçu comme une invitation : à prendre le temps, à quitter Cotonou, à suivre une procession, à remonter le Mono en pirogue. Les informations pratiques changent vite dans un pays en plein chantier : vérifiez toujours les horaires et les dates avant de vous déplacer.</p>
+<p class="muted" style="font-size:24px">Informations vérifiées le 1er décembre 2026. Adresses et notes issues des fiches Google Maps à cette date.</p>
+"""),
 
 dict(type="html", title="Crédits photographiques et sources", chapter="Pour finir", html="{CREDITS}"),
 ]

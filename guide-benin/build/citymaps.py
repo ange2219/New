@@ -2,8 +2,7 @@ import json, os, time, urllib.parse, urllib.request
 BASE = os.path.dirname(os.path.abspath(__file__)); DATA = os.path.join(BASE, "..", "data")
 UA = {"User-Agent": "BeninGuideResearch/1.0 (editorial research)"}
 CITIES = [("cotonou", "Cotonou", 1), ("ouidah", "Ouidah", 2), ("portonovo", "Porto-Novo", 3), ("abomey", "Abomey", 4), ("calavi", "Abomey-Calavi", 5),
-          ("grandpopo", "Grand-Popo", 6), ("possotome", "Possotomè", 7), ("dassa", "Dassa-Zoumè", 8), ("savalou", "Savalou", 9),
-          ("natitingou", "Natitingou", 10), ("nikki", "Nikki", 11), ("ketou", "Kétou", 12)]
+          ("grandpopo", "Grand-Popo", 6), ("nikki", "Nikki", 7)]
 cache_p = os.path.join(DATA, "cities.json")
 cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}
 for key, name, _ in CITIES:
@@ -35,18 +34,18 @@ def svg(highlight=None, w=300, labels=False):
             else: out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{w*0.018:.1f}" fill="#8c7b63"/>')
         else:
             out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6.5" fill="#b4472a" stroke="#fff" stroke-width="1.5"/>')
-            SOUTH = ["portonovo", "calavi", "possotome", "cotonou", "ouidah", "grandpopo"]
+            SOUTH = ["portonovo", "calavi", "cotonou", "ouidah", "grandpopo"]
             if labels and key in SOUTH:
                 disp = {"calavi": "Ganvié (Abomey-Calavi)"}.get(key, name)
                 lx = X(W1) - 60; ly = Y(7.0) + 26 * SOUTH.index(key)
                 out.append(f'<polyline points="{x:.1f},{y:.1f} {lx-8:.1f},{ly-5:.1f}" fill="none" stroke="#8c7b63" stroke-width="1"/>')
-                out.append(f'<text x="{lx:.1f}" y="{ly:.1f}" font-family="Inter" font-size="15" font-weight="600" fill="#1d1a16">{num:02d} {disp}</text>')
+                out.append(f'<text x="{lx:.1f}" y="{ly:.1f}" font-family="Inter" font-size="17" font-weight="600" fill="#1d1a16">{num:02d} {disp}</text>')
                 continue
             if labels:
                 right = key not in ("cotonou", "portonovo", "ketou", "nikki")
                 dy = {"calavi": -9, "ouidah": 12, "grandpopo": 14, "possotome": -2, "cotonou": 12, "portonovo": -6, "savalou": 4}.get(key, 4)
                 anchor = "start" if right else "end"; dx = 11 if right else -11
-                out.append(f'<text x="{x+dx:.1f}" y="{y+dy:.1f}" font-family="Inter" font-size="15" font-weight="600" fill="#1d1a16" text-anchor="{anchor}">{num:02d} {name}</text>')
+                out.append(f'<text x="{x+dx:.1f}" y="{y+dy:.1f}" font-family="Inter" font-size="17" font-weight="600" fill="#1d1a16" text-anchor="{anchor}">{num:02d} {name}</text>')
     out.append("</svg>"); return "\n".join(out)
 open(os.path.join(BASE, "maps", "benin_cities.svg"), "w").write(svg(labels=True, w=460).replace("viewBox=\"0 0 460 ", "viewBox=\"0 0 700 ").replace("width=\"460\"", "width=\"700\""))
 for key, _, _ in CITIES:
