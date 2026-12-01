@@ -16,6 +16,7 @@ env = Environment(loader=BaseLoader(), autoescape=False, trim_blocks=True, lstri
 env.globals.update(B.env.globals)
 
 T = env.from_string(r"""
+{% macro whole(key, maxh=900, label='') %}{% set p = photo(key) %}{% if p %}{% if p.width >= p.height %}<img class="whole" src="{{p.file}}" alt="">{% else %}<div class="portrait" style="height:{{maxh}}px"><img src="{{p.file}}" alt="" style="height:{{maxh}}px;width:auto"></div>{% endif %}{% else %}<div class="ph-empty"><div class="nophoto"><span>{{label}}</span></div></div>{% endif %}{% endmacro %}
 {% macro img(key, label='') %}{% set p = photo(key) %}{% if p %}<img src="{{p.file}}" alt="" style="width:100%;height:100%;object-fit:cover;object-position: {{ POS.get(key, 'center') }}">{% else %}<div class="nophoto"><span>{{label}}</span></div>{% endif %}{% endmacro %}
 {% macro cred(key) %}{% if photo(key) %}<div class="credit">{{ credit(key) }}</div>{% endif %}{% endmacro %}
 {% macro flag(f) %}{% if f == 'soon' %}<span class="flag">Bientôt</span>{% endif %}{% endmacro %}
@@ -32,7 +33,7 @@ T = env.from_string(r"""
  <div class="credit">{{ credit(pg.photo) }}</div></section>
 
 {% elif pg.type in ('opener', 'compact') %}
-<section class="full opener" id="ch{{pg.num}}"><div class="ph">{{ img(pg.photo) }}{% if photo(pg.photo) %}<div class="credit">{{ credit(pg.photo) }}</div>{% endif %}</div>
+<section class="full opener" id="ch{{pg.num}}"><div class="oph">{{ whole(pg.photo, 820) }}</div>{% if photo(pg.photo) %}<div class="credit" style="padding:0 64px">{{ credit(pg.photo) }}</div>{% endif %}
  <div class="txt"><div class="num">Chapitre {{ '%02d' % pg.num }}</div><h1>{{pg.title}}</h1><div class="region">{{pg.region}}</div><div class="lede">{{pg.lede}}</div></div></section>
 <section class="sect cont" style="margin-top:0">
  {% for b in pg.body %}<p>{{b}}</p>{% endfor %}
@@ -44,7 +45,7 @@ T = env.from_string(r"""
 
 {% elif pg.type == 'places' %}
 <section class="sect">{{ head(pg) }}
- {% for it in pg['items'] %}<div class="card"><div class="top"><div class="ph">{{ img(it.photo, 'Bientôt' if it.flag == 'soon' else it.name) }}</div>{{ cred(it.photo) }}
+ {% for it in pg['items'] %}<div class="card"><div class="top">{{ whole(it.photo, 760, 'Bientôt' if it.flag == 'soon' else it.name) }}{{ cred(it.photo) }}
   <div class="kicker tag">{{it.tag}}{{ flag(it.flag) }}</div><h3>{{it.name}}</h3></div><p>{{it.text}}</p>
   {% if it.info %}<div class="info">{{it.info}}</div>{% endif %}
   <div class="links">{% if it.place %}<a href="{{ maps_link(it.place) }}">Voir sur Google Maps ↗</a>{% endif %}{% for l in it.get('links', []) %}<a class="terra" href="{{ href(l[1]) }}">{{l[0]}} ↗</a>{% endfor %}</div>
@@ -52,7 +53,7 @@ T = env.from_string(r"""
 
 {% elif pg.type == 'feature' %}
 <section class="sect">{{ head(pg) }}
- <div class="fig"><div class="ph">{{ img(pg.photo) }}</div>{{ cred(pg.photo) }}</div>
+ <div class="fig">{{ whole(pg.photo, 860) }}{{ cred(pg.photo) }}</div>
  {% if pg.kicker %}<div class="kicker">{{pg.kicker}}</div>{% endif %}<h3 style="font-size:50px;line-height:1.12;margin:8px 0 18px">{{pg.h}}</h3>
  {% if pg.lede %}<div class="lede">{{pg.lede}}</div>{% endif %}
  {% for b in pg.paras %}<p>{{b}}</p>{% endfor %}

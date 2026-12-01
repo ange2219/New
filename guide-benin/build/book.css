@@ -149,3 +149,12 @@ h2 { font-size: 58px; line-height: 1.05; font-weight: 700; margin-bottom: 10px; 
 .opener .txt { padding: 48px 64px 0; }
 .opener h1 { font-size: 120px; }
 .opener .lede { font-size: 34px; }
+/* Photos entières : aucune coupe, proportions d'origine */
+img.whole { width: 100%; height: auto; border-radius: 6px; }
+.portrait { background: var(--cream); border-radius: 6px; display: flex; justify-content: center; }
+.portrait img { border-radius: 0; }
+.ph-empty { height: 240px; border-radius: 6px; overflow: hidden; }
+.opener .oph img.whole { border-radius: 0; }
+.opener .oph .portrait { border-radius: 0; background: var(--night); }
+.opener .txt { padding-top: 34px; }
+.fig img.whole { border-radius: 6px; }
