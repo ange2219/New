@@ -14,7 +14,7 @@
 | Kétou | **Ajouté** : chapitre court d'une page |
 | Photos | **Uniquement des photos libres de droits** (licences libres de type Creative Commons ou domaine public, avec le crédit de l'auteur) |
 | Format | **Horizontal**, pensé pour l'écran (magazine numérique) |
-| Pages « Bénin Bouge » et « Gro Griot » | En attente de leurs liens |
+| Réseaux sociaux | Bénin Bouge et Gro Griot sont des exemples de départ : exploration élargie, voir section 6 bis |
 
 **Vidéos vérifiées** : l'accès à YouTube est désormais ouvert. Sur les 47 vidéos présélectionnées, 45 existent et le nom de leur chaîne est confirmé (✅ dans les tableaux). Deux liens morts ont été retirés. Les dates de publication seront relevées à l'étape 2.
 
@@ -614,6 +614,73 @@ Si la décision n° 1 conduit à retirer le Nord : 5 pages libérées, à redist
    Avez-vous déjà des partenariats ou un budget photo ?
 5. **Accès réseau pour l'étape 2** : j'aurai besoin d'accéder à youtube.com, google.com (Maps) et aux sites officiels pour vérifier chaque lien et tester les QR codes. Je vous le proposerai au lancement de l'étape 2 ; l'ouverture nécessitera votre approbation.
 6. **Format de mise en page** : A4 portrait (impression et écran) ou format paysage « magazine numérique » ?
+
+---
+
+## 6 bis. Investigation sur les réseaux sociaux (complément du 01/12/2026)
+
+« Bénin Bouge » et « Gro Griot » n'étaient que des exemples de départ. L'exploration a été élargie à YouTube (recherche directe, désormais possible), TikTok (vidéos indexées, vérifiées une à une) et aux comptes cités par les créateurs. Facebook et Instagram exigent une connexion : seul leur contenu indexé a pu être lu.
+
+### Comptes et médias identifiés
+
+| Compte | Plateforme | Ce qu'il apporte au guide |
+|---|---|---|
+| **Bénin Bouge** (facebook.com/BeninBouge) | TikTok (≈407 000 abonnés), YouTube « Bénin Bouge TV », Facebook, Instagram, X | Média digital : vues aériennes de Cotonou (Étoile Rouge), métamorphose des villes (Cotonou, Parakou), nouveaux équipements. Découverte : le **navire-musée L'Aurore** à Ouidah |
+| **BENIN à la Carte** | YouTube | Créateur béninois de référence : Ouidah (63 000 vues), Grand-Popo, Dassa-Zoumè, Centre Okuta |
+| **Sweet Benin** | YouTube | Lac Ahémé, Hôtel Tata Somba |
+| **Mêlossou et le Bénin révélé** | YouTube | Palais méconnus d'Abomey |
+| **Benin Drone Lab** | YouTube | Images aériennes de Cotonou |
+| **TRAVEL YOURSELF AU TOUR DU MONDE** | YouTube | Abomey, Kota, Bouche du Roy, Dassa, Savalou |
+| **@laguide229** | TikTok | Bonnes adresses de Cotonou, avec horaires et budgets |
+| **@explore.benin**, **@decouvre.bj**, **@miwakponbenin**, **@voyagerbenin**, **@culturedubenin** | TikTok | Lieux à visiter, découvertes nature, culture vodun |
+| **@miss_jenn__** | TikTok | Nouveaux restaurants et cafés de Cotonou |
+| **@theafricanvo**, **@thejumokesmiley_**, **@ihunanya_** | TikTok | Voyageurs nigérians : hôtels, budgets, « 6 lieux à voir à Cotonou » |
+
+### Les vidéos les plus vues sur le Bénin (repères d'audience)
+
+| Vidéo | Chaîne | Vues | Lien |
+|---|---|---|---|
+| Bénin : ils survivent avec 5€ par jour dans ce village flottant (Ganvié) | Immersion | ≈900 000 | [lien](https://www.youtube.com/watch?v=pKkhH95QuXY) |
+| BENIN 🇧🇯 (publiée le 23/06/2024) | Passenger Paramvir | ≈832 000 | [lien](https://www.youtube.com/watch?v=NhoWW_pmyxE) |
+| Why is Nobody Traveling to Benin Republic? | Tayo Aina | ≈719 000 | [lien](https://www.youtube.com/watch?v=HD5jpGZ5uGI) |
+| Ultimate Travel Experience in Benin | Fit Men Cook | ≈710 000 | [lien](https://www.youtube.com/watch?v=FvdFLGvpitQ) |
+| This West African Country Shocked Me… Cotonou | Davud Akhundzada | ≈360 000 | [lien](https://www.youtube.com/watch?v=CmprZqF6m-M) |
+| Cotonou : la ville la plus attractive d'Afrique de l'Ouest ? | Tõnd Média | ≈192 000 | [lien](https://www.youtube.com/watch?v=ISyjljqUP1g) |
+| Inside Africa's Largest Floating Village! (Ganvié, 18/10/2021) | Tayo Aina | ≈167 000 | [lien](https://www.youtube.com/watch?v=QxjKGR1TlFI) |
+| Ganvié, l'époustouflante Venise d'Afrique | RTBF | ≈143 000 | [lien](https://www.youtube.com/watch?v=CK3sx_aTkR0) |
+| Voyage au Bénin : découverte de Cotonou… | Voyager avec Moez | ≈136 000 | [lien](https://www.youtube.com/watch?v=DetPu1TwqJ8) |
+| Cotonou, Ouidah, Ganvié : les trésors francophones du Bénin | TV5MONDE | ≈95 000 | [lien](https://www.youtube.com/watch?v=7hvqxD8VZf0) |
+| Bénin, une autre Afrique | Échappées belles | ≈63 000 | [lien](https://www.youtube.com/watch?v=OeTbVmQ7azo) |
+| Ouidah, city of the Royal Python… | BENIN à la Carte | ≈63 000 | [lien](https://www.youtube.com/watch?v=sKqq9P5hMAo) |
+| Découvrez la plus BELLE ville d'Afrique de l'Ouest : Cotonou (18/01/2026) | Way Back 2 Afrika | ≈36 000 | [lien](https://www.youtube.com/watch?v=OJ4n7oNqGVc) |
+| Vaudou : le temple des Pythons à Ouidah (27/08/2022) | RTBF | ≈36 000 | [lien](https://www.youtube.com/watch?v=vYVRlbQlSg4) |
+
+Constat : les voyageurs étrangers retiennent surtout trois choses, la propreté et la transformation de Cotonou, Ganvié et le vodun de Ouidah. Le guide doit répondre à ces attentes, puis surprendre avec ce que ces vidéos ne montrent pas (Nord, lacs, fêtes d'août).
+
+### Lieux découverts grâce aux réseaux sociaux (à vérifier à l'étape 2, tous ❓ ou 🕒)
+
+| Chapitre | Lieu ou adresse | Ce qui ressort | Source |
+|---|---|---|---|
+| Cotonou | **El Dorado Beach Club** (Akpakpa, quartier Jack) | Rare plage de Cotonou où la baignade est surveillée, derrière un brise-lames ; piscine, sports | Le Petit Journal + TikTok |
+| Cotonou | **Corniche d'Akpakpa** | Promenade face à l'Atlantique, dauphins parfois visibles | TikTok |
+| Cotonou | **Plage de Togbin** | « Paradis caché », vagues plus calmes | TikTok |
+| Cotonou | **Mur du port** | Très longue fresque de street art | TikTok |
+| Cotonou | **Village du bronze**, marché d'art | Artisanat | TikTok |
+| Cotonou | **3.14 Atelier** (Haie Vive) | Buffet 100 % béninois, 10 000 à 15 000 FCFA | TikTok |
+| Cotonou | **The Park** (Vodjè), **Kaya** (Cadjèhoun), **Skyline**, **Isida Terrace**, **Byblos**, **Hey'grill** | Adresses tendance, horaires et budgets publiés par les créateurs | TikTok |
+| Ouidah | **Navire-musée « L'Aurore »** | Réplique grandeur nature d'un navire négrier, installée dans un lagon près de la Porte du Non-Retour. « Ouverture prochaine » (avril 2026) | Bénin Bouge, Bénin Web TV, Africanews |
+| Ouidah | **Native Hotel** | Hôtel-boutique contemporain au centre-ville | TikTok |
+| Ouidah | **Hakuna Matata** (Route des Esclaves) | Repas dès 5 000 FCFA | TikTok |
+| Ouidah | **Kolè** | Cuisine traditionnelle, on peut participer à la préparation | TikTok |
+| Ouidah / lac Ahémé | **Bel Ami Hotel** (Tokpa-Domè) | Au bord du lac Ahémé, 30 000 FCFA la nuit avec petit-déjeuner | TikTok |
+| Porto-Novo | **Rivière Noire** (Adjarra, ≈10 km) | Balade guidée en pirogue dans la mangrove, ateliers tam-tam et vannerie, temple vodun. Présentée par le site officiel benin.bj | benin.bj + TikTok |
+| Porto-Novo | **Cité lacustre des Aguégués** | Alternative moins fréquentée à Ganvié | Routard |
+| Possotomè | **Lac Toho** et le **Village d'Hélène** | Lac voisin d'Ahémé, lieu discret, restaurant flottant | TikTok |
+| Grand-Popo | **Millenium Popo Beach Hotel**, **La Maison Blanche**, **Résidence GEMME**, **Nyumba Lodges** | Hôtels face à la mer, très présents sur TikTok | TikTok |
+| Natitingou | **Cascades de Boukoumbé** | Petites chutes, en plus de Kota et Tanougou | TikTok |
+| Cotonou | **Keith Sonon** | Cheffe béninoise, marathon culinaire « Guinness World Record » suivi par Bénin Bouge : piste pour un portrait gastronomique | Bénin Bouge TV |
+
+**Proposition** : ajouter la **Rivière Noire (Adjarra)** et le **lac Toho** comme escapades dans les chapitres Porto-Novo et Possotomè, et l'**El Dorado Beach Club** dans Cotonou (information pratique précieuse, car la plupart des plages de la ville sont dangereuses pour la baignade).
 
 ---
 
